@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # LigaNova (frontend)
 
 Web de clasificación de torneos. Esta primera versión es solo frontend: HTML, CSS (Tailwind v4) y JavaScript modular, sin backend.
@@ -40,3 +41,6 @@ Lucide, cargado por CDN con versión fija en `index.html`. Se usan así: `<i dat
 - Los puntos por posición de `formato.puntosPorPosicion` son de ejemplo: cámbialos por los oficiales en `public/data/torneo.json`.
 - El reglamento se edita en el mismo JSON. Si pones la ruta de un PDF en `reglamento.pdf`, aparece el botón de descarga.
 - Los logos de `public/logos/` son provisionales. En los SVG el texto usa una fuente de respaldo: para el logo final conviene convertir el texto a trazos.
+=======
+# LIGANOVA
+>>>>>>> 1f5ea23d7451a946cd34776986018a6febf87057
