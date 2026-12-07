@@ -1,0 +1,756 @@
+{
+  "marca": "LigaNova",
+  "nombre": "Copa LigaNova",
+  "edicion": "2027",
+  "juego": "Free Fire",
+  "descripcion": "El torneo de Free Fire en cuatro regiones: Norteamérica, LATAM Norte, LATAM Sur y Brasil. Cada región reúne a 30 equipos que juegan salas seguidas, y gana quien sume más puntos.",
+  "contacto": "contacto@liganova.example",
+  "fechaInicio": "2027-01-18",
+  "regionInicial": "sur",
+  "inscripciones": {
+    "resumen": "11 al 13 de enero",
+    "apertura": "Lunes 11 de enero",
+    "horaApertura": "",
+    "cierre": "Miércoles 13 de enero",
+    "plataforma": "En esta web",
+    "plataformaNota": "El capitán llena el formulario de Inscripciones.",
+    "cupos": "30 equipos por región",
+    "cuposNota": "Otros 4 equipos quedan en lista de espera y suben si un confirmado falla."
+  },
+  "regiones": [
+    {
+      "id": "eeuu",
+      "codigo": "EEUU",
+      "nombre": "Norteamérica",
+      "cupos": 30,
+      "espera": 4,
+      "paises": [
+        {
+          "codigo": "USA",
+          "nombre": "Estados Unidos"
+        },
+        {
+          "codigo": "CAN",
+          "nombre": "Canadá"
+        },
+        {
+          "codigo": "DOM",
+          "nombre": "República Dominicana"
+        },
+        {
+          "codigo": "JAM",
+          "nombre": "Jamaica"
+        },
+        {
+          "codigo": "CAR",
+          "nombre": "Otra isla del Caribe"
+        }
+      ]
+    },
+    {
+      "id": "norte",
+      "codigo": "NORTE",
+      "nombre": "LATAM Norte",
+      "cupos": 30,
+      "espera": 4,
+      "paises": [
+        {
+          "codigo": "MEX",
+          "nombre": "México"
+        },
+        {
+          "codigo": "COL",
+          "nombre": "Colombia"
+        },
+        {
+          "codigo": "GTM",
+          "nombre": "Guatemala"
+        },
+        {
+          "codigo": "CRC",
+          "nombre": "Costa Rica"
+        },
+        {
+          "codigo": "ECU",
+          "nombre": "Ecuador"
+        },
+        {
+          "codigo": "SLV",
+          "nombre": "El Salvador"
+        },
+        {
+          "codigo": "HND",
+          "nombre": "Honduras"
+        },
+        {
+          "codigo": "NIC",
+          "nombre": "Nicaragua"
+        },
+        {
+          "codigo": "PAN",
+          "nombre": "Panamá"
+        },
+        {
+          "codigo": "VEN",
+          "nombre": "Venezuela"
+        },
+        {
+          "codigo": "BLZ",
+          "nombre": "Belice"
+        },
+        {
+          "codigo": "SUR",
+          "nombre": "Surinam"
+        }
+      ]
+    },
+    {
+      "id": "sur",
+      "codigo": "SUR",
+      "nombre": "LATAM Sur",
+      "cupos": 30,
+      "espera": 4,
+      "paises": [
+        {
+          "codigo": "ARG",
+          "nombre": "Argentina"
+        },
+        {
+          "codigo": "CHL",
+          "nombre": "Chile"
+        },
+        {
+          "codigo": "PER",
+          "nombre": "Perú"
+        },
+        {
+          "codigo": "BOL",
+          "nombre": "Bolivia"
+        },
+        {
+          "codigo": "URY",
+          "nombre": "Uruguay"
+        },
+        {
+          "codigo": "PRY",
+          "nombre": "Paraguay"
+        }
+      ]
+    },
+    {
+      "id": "br",
+      "codigo": "BR",
+      "nombre": "Brasil",
+      "cupos": 30,
+      "espera": 4,
+      "paises": [
+        {
+          "codigo": "BRA",
+          "nombre": "Brasil"
+        }
+      ]
+    }
+  ],
+  "pasos": [
+    {
+      "titulo": "Inscripción",
+      "texto": "3 días para registrar tu equipo. Cada región tiene 30 lugares y 4 en lista de espera."
+    },
+    {
+      "titulo": "Verificación",
+      "texto": "El staff revisa los registros y aprueba a los equipos."
+    },
+    {
+      "titulo": "Salas",
+      "texto": "5 salas por fase, una tras otra, en cada región."
+    },
+    {
+      "titulo": "Puntaje",
+      "texto": "Puntos por posición más 1 por cada kill. Gana el mayor puntaje."
+    },
+    {
+      "titulo": "Campeón",
+      "texto": "Si hay empate, gana quien se llevó el Booyah final."
+    }
+  ],
+  "puntaje": {
+    "texto": "Cada partida suma puntos por la posición final y 1 punto extra por cada kill.",
+    "filas": [
+      {
+        "etiqueta": "1.º lugar (Booyah)",
+        "valor": "12"
+      },
+      {
+        "etiqueta": "2.º lugar",
+        "valor": "10"
+      },
+      {
+        "etiqueta": "3.º lugar",
+        "valor": "8"
+      },
+      {
+        "etiqueta": "4.º lugar",
+        "valor": "5"
+      },
+      {
+        "etiqueta": "5.º al 12.º lugar",
+        "valor": "1 cada uno"
+      },
+      {
+        "etiqueta": "Cada kill",
+        "valor": "+1"
+      }
+    ]
+  },
+  "agenda": [
+    {
+      "fecha": "2027-01-11",
+      "corta": "11 ene",
+      "titulo": "Abren las inscripciones"
+    },
+    {
+      "fecha": "2027-01-13",
+      "corta": "13 ene",
+      "titulo": "Cierran las inscripciones"
+    },
+    {
+      "fecha": "2027-01-14",
+      "corta": "14 ene",
+      "titulo": "Se confirman los equipos y la lista de espera"
+    },
+    {
+      "fecha": "2027-01-18",
+      "corta": "18 ene",
+      "titulo": "Comienza el torneo"
+    }
+  ],
+  "redes": [
+    {
+      "nombre": "Instagram",
+      "url": "https://www.instagram.com/"
+    },
+    {
+      "nombre": "YouTube",
+      "url": "https://www.youtube.com/"
+    },
+    {
+      "nombre": "Discord",
+      "url": "https://discord.com/"
+    },
+    {
+      "nombre": "WhatsApp",
+      "url": "https://www.whatsapp.com/"
+    }
+  ],
+  "tablasDemo": {
+    "eeuu": {
+      "titulo": "Norteamérica, clasificación",
+      "nota": "Datos de ejemplo",
+      "filas": [
+        {
+          "equipo": "Liberty Five",
+          "pais": "USA",
+          "logo": null,
+          "booyahs": 1,
+          "puntosPosicion": 38,
+          "kills": 19,
+          "total": 57
+        },
+        {
+          "equipo": "Isla Roja",
+          "pais": "JAM",
+          "logo": null,
+          "booyahs": 1,
+          "puntosPosicion": 20,
+          "kills": 23,
+          "total": 43
+        },
+        {
+          "equipo": "Capital Ops",
+          "pais": "USA",
+          "logo": null,
+          "booyahs": 0,
+          "puntosPosicion": 21,
+          "kills": 20,
+          "total": 41
+        },
+        {
+          "equipo": "Caribe FC",
+          "pais": "DOM",
+          "logo": null,
+          "booyahs": 0,
+          "puntosPosicion": 9,
+          "kills": 29,
+          "total": 38
+        },
+        {
+          "equipo": "Coral Kings",
+          "pais": "DOM",
+          "logo": null,
+          "booyahs": 0,
+          "puntosPosicion": 23,
+          "kills": 12,
+          "total": 35
+        },
+        {
+          "equipo": "Eagle Crew",
+          "pais": "USA",
+          "logo": null,
+          "booyahs": 0,
+          "puntosPosicion": 12,
+          "kills": 17,
+          "total": 29
+        },
+        {
+          "equipo": "Maple Squad",
+          "pais": "CAN",
+          "logo": null,
+          "booyahs": 0,
+          "puntosPosicion": 5,
+          "kills": 21,
+          "total": 26
+        },
+        {
+          "equipo": "Frost Wolves",
+          "pais": "CAN",
+          "logo": null,
+          "booyahs": 0,
+          "puntosPosicion": 5,
+          "kills": 18,
+          "total": 23
+        }
+      ]
+    },
+    "norte": {
+      "titulo": "LATAM Norte, clasificación",
+      "nota": "Datos de ejemplo",
+      "filas": [
+        {
+          "equipo": "Volcán",
+          "pais": "COL",
+          "logo": null,
+          "booyahs": 2,
+          "puntosPosicion": 31,
+          "kills": 30,
+          "total": 61
+        },
+        {
+          "equipo": "Selva Norte",
+          "pais": "CRC",
+          "logo": null,
+          "booyahs": 0,
+          "puntosPosicion": 25,
+          "kills": 31,
+          "total": 56
+        },
+        {
+          "equipo": "Trópico",
+          "pais": "PAN",
+          "logo": null,
+          "booyahs": 0,
+          "puntosPosicion": 14,
+          "kills": 29,
+          "total": 43
+        },
+        {
+          "equipo": "Pirata MX",
+          "pais": "ECU",
+          "logo": null,
+          "booyahs": 0,
+          "puntosPosicion": 21,
+          "kills": 22,
+          "total": 43
+        },
+        {
+          "equipo": "Quetzal",
+          "pais": "SLV",
+          "logo": null,
+          "booyahs": 1,
+          "puntosPosicion": 20,
+          "kills": 17,
+          "total": 37
+        },
+        {
+          "equipo": "Cóndor Azul",
+          "pais": "GTM",
+          "logo": null,
+          "booyahs": 0,
+          "puntosPosicion": 16,
+          "kills": 19,
+          "total": 35
+        },
+        {
+          "equipo": "Alba Team",
+          "pais": "MEX",
+          "logo": null,
+          "booyahs": 0,
+          "puntosPosicion": 5,
+          "kills": 19,
+          "total": 24
+        },
+        {
+          "equipo": "Jaguar Pro",
+          "pais": "MEX",
+          "logo": null,
+          "booyahs": 0,
+          "puntosPosicion": 9,
+          "kills": 9,
+          "total": 18
+        }
+      ]
+    },
+    "sur": {
+      "titulo": "LATAM Sur, clasificación",
+      "nota": "Datos de ejemplo",
+      "filas": [
+        {
+          "equipo": "Tormenta",
+          "pais": "ARG",
+          "logo": null,
+          "booyahs": 0,
+          "puntosPosicion": 30,
+          "kills": 18,
+          "total": 48
+        },
+        {
+          "equipo": "Patagonia",
+          "pais": "CHL",
+          "logo": null,
+          "booyahs": 0,
+          "puntosPosicion": 23,
+          "kills": 21,
+          "total": 44
+        },
+        {
+          "equipo": "Andes Crew",
+          "pais": "CHL",
+          "logo": null,
+          "booyahs": 1,
+          "puntosPosicion": 16,
+          "kills": 27,
+          "total": 43
+        },
+        {
+          "equipo": "Nómada",
+          "pais": "URY",
+          "logo": null,
+          "booyahs": 1,
+          "puntosPosicion": 16,
+          "kills": 24,
+          "total": 40
+        },
+        {
+          "equipo": "Guaraní",
+          "pais": "PRY",
+          "logo": null,
+          "booyahs": 1,
+          "puntosPosicion": 20,
+          "kills": 20,
+          "total": 40
+        },
+        {
+          "equipo": "Cóndor FC",
+          "pais": "PER",
+          "logo": null,
+          "booyahs": 0,
+          "puntosPosicion": 12,
+          "kills": 19,
+          "total": 31
+        },
+        {
+          "equipo": "Pampa Gaming",
+          "pais": "ARG",
+          "logo": null,
+          "booyahs": 0,
+          "puntosPosicion": 13,
+          "kills": 16,
+          "total": 29
+        },
+        {
+          "equipo": "Rayo Sur",
+          "pais": "ARG",
+          "logo": null,
+          "booyahs": 0,
+          "puntosPosicion": 5,
+          "kills": 14,
+          "total": 19
+        }
+      ]
+    },
+    "br": {
+      "titulo": "Brasil, clasificación",
+      "nota": "Datos de ejemplo",
+      "filas": [
+        {
+          "equipo": "Carioca Pro",
+          "pais": "BRA",
+          "logo": null,
+          "booyahs": 1,
+          "puntosPosicion": 32,
+          "kills": 26,
+          "total": 58
+        },
+        {
+          "equipo": "Tupã Gaming",
+          "pais": "BRA",
+          "logo": null,
+          "booyahs": 1,
+          "puntosPosicion": 23,
+          "kills": 26,
+          "total": 49
+        },
+        {
+          "equipo": "Sertão FC",
+          "pais": "BRA",
+          "logo": null,
+          "booyahs": 0,
+          "puntosPosicion": 18,
+          "kills": 25,
+          "total": 43
+        },
+        {
+          "equipo": "Tropa Verde",
+          "pais": "BRA",
+          "logo": null,
+          "booyahs": 0,
+          "puntosPosicion": 23,
+          "kills": 20,
+          "total": 43
+        },
+        {
+          "equipo": "Pampa BR",
+          "pais": "BRA",
+          "logo": null,
+          "booyahs": 0,
+          "puntosPosicion": 19,
+          "kills": 22,
+          "total": 41
+        },
+        {
+          "equipo": "Samba Squad",
+          "pais": "BRA",
+          "logo": null,
+          "booyahs": 1,
+          "puntosPosicion": 16,
+          "kills": 14,
+          "total": 30
+        },
+        {
+          "equipo": "Amazônia",
+          "pais": "BRA",
+          "logo": null,
+          "booyahs": 0,
+          "puntosPosicion": 12,
+          "kills": 18,
+          "total": 30
+        },
+        {
+          "equipo": "Onça Pintada",
+          "pais": "BRA",
+          "logo": null,
+          "booyahs": 0,
+          "puntosPosicion": 5,
+          "kills": 14,
+          "total": 19
+        }
+      ]
+    }
+  },
+  "formato": {
+    "intro": "Cada región juega por separado: 30 equipos, salas seguidas y gana quien sume más puntos.",
+    "mapa": [
+      "Inscripción de 3 días",
+      "30 equipos por región",
+      "5 salas por fase",
+      "Tabla final por región"
+    ],
+    "puntosPorPosicion": [
+      12,
+      10,
+      8,
+      5,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "puntosPorKill": 1,
+    "puntajeNota": "",
+    "desempates": [
+      "Gana el equipo que se llevó el Booyah final"
+    ],
+    "desempatesNota": "Criterio por confirmar con la organización.",
+    "sala": [
+      {
+        "etiqueta": "Formato",
+        "valor": "Salas seguidas; gana el mayor puntaje"
+      },
+      {
+        "etiqueta": "Equipos por sala",
+        "valor": "12"
+      },
+      {
+        "etiqueta": "Salas por fase",
+        "valor": "5"
+      },
+      {
+        "etiqueta": "Modo",
+        "valor": "Escuadras"
+      },
+      {
+        "etiqueta": "Dispositivos",
+        "valor": "Solo móviles Android o iOS. No se permite PC ni emulador."
+      }
+    ]
+  },
+  "reglas": {
+    "edadMinima": 16,
+    "titulares": 4,
+    "suplentes": 2,
+    "minimoNacionales": 4,
+    "uid": {
+      "min": 8,
+      "max": 12
+    },
+    "logo": {
+      "tipos": [
+        "image/png",
+        "image/jpeg",
+        "image/webp"
+      ],
+      "etiqueta": "PNG, JPG o WEBP",
+      "maxMB": 2
+    },
+    "roles": [
+      "Rusher",
+      "Soporte",
+      "Francotirador",
+      "Granadero",
+      "IGL"
+    ],
+    "dispositivos": [
+      {
+        "id": "android",
+        "nombre": "Móvil Android"
+      },
+      {
+        "id": "ios",
+        "nombre": "Móvil iOS"
+      }
+    ]
+  },
+  "requisitos": [
+    {
+      "titulo": "Edad mínima",
+      "texto": "Cada jugador debe cumplir 16 años antes del inicio del torneo."
+    },
+    {
+      "titulo": "Plantilla",
+      "texto": "Hasta 6 jugadores: 4 titulares y 2 suplentes."
+    },
+    {
+      "titulo": "Nacionalidad",
+      "texto": "Al menos 4 jugadores son del país con el que se inscribe el equipo. Los otros 2 pueden ser de otro país de la misma región."
+    },
+    {
+      "titulo": "Dispositivo",
+      "texto": "Solo móviles Android o iOS. No se permite PC ni emulador."
+    },
+    {
+      "titulo": "Verificación",
+      "texto": "El staff revisa la edad y la identidad de los jugadores antes de aprobar el equipo."
+    },
+    {
+      "titulo": "Cupos y plazo",
+      "texto": "30 equipos por región y 4 en lista de espera. Las inscripciones duran 3 días."
+    }
+  ],
+  "reglamento": {
+    "pdf": null,
+    "actualizacion": {
+      "fecha": "2027-01-08",
+      "corta": "8 ene 2027",
+      "titulo": "Reglamento actualizado",
+      "texto": "Se aclararon estos puntos. El resto se mantiene igual.",
+      "puntos": [
+        {
+          "clave": "Dispositivos",
+          "texto": "Solo móviles Android o iOS. Quedan fuera PC y emuladores."
+        },
+        {
+          "clave": "Nacionalidad",
+          "texto": "4 de los 6 jugadores deben ser del país del equipo."
+        },
+        {
+          "clave": "Cupos",
+          "texto": "30 equipos por región y 4 en lista de espera."
+        }
+      ]
+    },
+    "secciones": [
+      {
+        "titulo": "Edad e identidad",
+        "texto": "Los jugadores deben tener al menos 16 años. La organización verifica la edad y la identidad de cada jugador antes de aprobar el equipo. Dar información falsa significa descalificación."
+      },
+      {
+        "titulo": "Plantilla",
+        "texto": "Cada equipo tiene hasta 6 jugadores: 4 titulares y 2 suplentes. Cada jugador se registra con su nombre completo, nick del juego, UID, rol, país y dispositivo."
+      },
+      {
+        "titulo": "Nacionalidad",
+        "texto": "Al menos 4 jugadores deben ser del país con el que se inscribe el equipo. Los otros 2 pueden ser de otro país de la misma región."
+      },
+      {
+        "titulo": "Dispositivos",
+        "texto": "Solo se juega desde móviles Android o iOS. No se permite el uso de PC ni de emuladores."
+      },
+      {
+        "titulo": "Cupos y lista de espera",
+        "texto": "Cada región acepta 30 equipos. Otros 4 quedan en lista de espera y suben, en orden, si un equipo confirmado no puede participar."
+      },
+      {
+        "titulo": "Puntaje y desempate",
+        "texto": "Cada sala es de 12 equipos. Se suman puntos por posición (12, 10, 8, 5 y 1 punto del 5.º al 12.º lugar) y 1 punto por cada kill. Gana el mayor puntaje; si hay empate, decide el Booyah final."
+      },
+      {
+        "titulo": "MVP",
+        "texto": "El MVP de cada partida es el jugador con más kills."
+      },
+      {
+        "titulo": "Sanciones",
+        "texto": "La organización se reserva el derecho de interpretar el reglamento, modificarlo y aplicar sanciones. Los cambios se avisan por los canales oficiales."
+      }
+    ]
+  },
+  "assets": [
+    {
+      "nombre": "Logo principal",
+      "archivo": "logos/liganova-logo.svg",
+      "formato": "SVG",
+      "fondo": "claro"
+    },
+    {
+      "nombre": "Logo en negro",
+      "archivo": "logos/liganova-logo-negro.svg",
+      "formato": "SVG",
+      "fondo": "claro"
+    },
+    {
+      "nombre": "Logo en blanco",
+      "archivo": "logos/liganova-logo-blanco.svg",
+      "formato": "SVG",
+      "fondo": "oscuro"
+    },
+    {
+      "nombre": "Isotipo",
+      "archivo": "logos/liganova-isotipo.svg",
+      "formato": "SVG",
+      "fondo": "claro"
+    }
+  ],
+  "assetsZip": "logos/liganova-logos.zip"
+}

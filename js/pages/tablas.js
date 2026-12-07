@@ -5,7 +5,7 @@ export const titulo = "Tablas";
 export function render() {
   return paginaPendiente({
     titulo,
-    resumen: "Posiciones por competencia, fase y grupo.",
+    resumen: "Clasificación independiente por región, calculada automáticamente.",
     sprint: "6",
   });
 }

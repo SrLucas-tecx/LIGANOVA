@@ -19,7 +19,7 @@ function mapa(f) {
 
   return `
   <section class="contenedor py-14 md:py-20" aria-labelledby="t-mapa">
-    <h2 id="t-mapa" class="font-display text-2xl font-bold sm:text-3xl">De las naciones a la Serie de Promoción</h2>
+    <h2 id="t-mapa" class="font-display text-2xl font-bold sm:text-3xl">Cómo se juega</h2>
     <p class="mt-3 max-w-2xl text-tinta-suave">${esc(f.intro)}</p>
     <ol class="mt-8 flex flex-wrap gap-y-3">${pasos}</ol>
   </section>`;
@@ -30,7 +30,7 @@ function puntaje(f) {
     .map(
       (pts, i) => `
       <div class="flex items-baseline justify-between border-b border-niebla py-2.5">
-        <dt class="text-tinta-suave">${i + 1}.º lugar</dt>
+        <dt class="text-tinta-suave">${i + 1}.º lugar${i === 0 ? " (Booyah)" : ""}</dt>
         <dd class="font-display text-lg font-bold tabular-nums">${esc(pts)}</dd>
       </div>`
     )
@@ -42,16 +42,14 @@ function puntaje(f) {
       <div>
         <h2 id="t-puntaje" class="font-display text-2xl font-bold sm:text-3xl">Sistema de puntaje</h2>
         <p class="mt-3 max-w-md text-tinta-suave">
-          Cada partida suma los puntos de la posición final más ${esc(f.puntosPorKill)} punto por cada eliminación.
+          Cada sala es de 12 equipos. Se suman los puntos de la posición final más ${esc(f.puntosPorKill)} punto por cada kill.
         </p>
-        <p class="mt-4 inline-flex items-center gap-2 rounded-lg bg-espera/20 px-3 py-2 text-sm font-medium">
-          <i data-lucide="info" class="size-4"></i>${esc(f.puntajeNota)}
-        </p>
+        ${f.puntajeNota ? `<p class="mt-4 inline-flex items-center gap-2 rounded-lg bg-espera/20 px-3 py-2 text-sm font-medium"><i data-lucide="info" class="size-4"></i>${esc(f.puntajeNota)}</p>` : ""}
       </div>
       <dl class="grid gap-x-8 border-t-2 border-tinta sm:grid-cols-2">
         ${celdas}
         <div class="flex items-baseline justify-between border-b border-niebla py-2.5 sm:col-span-2">
-          <dt class="font-semibold">Cada eliminación (kill)</dt>
+          <dt class="font-semibold">Cada kill</dt>
           <dd class="font-display text-lg font-bold tabular-nums">+${esc(f.puntosPorKill)}</dd>
         </div>
       </dl>
@@ -74,7 +72,8 @@ function desempates(f) {
   <section class="contenedor grid gap-8 py-14 md:grid-cols-[1fr_1.3fr] md:gap-16 md:py-20" aria-labelledby="t-desempate">
     <div>
       <h2 id="t-desempate" class="font-display text-2xl font-bold sm:text-3xl">Criterios de desempate</h2>
-      <p class="mt-3 max-w-md text-tinta-suave">Si dos equipos terminan una etapa con los mismos puntos, se aplican en este orden.</p>
+      <p class="mt-3 max-w-md text-tinta-suave">Si dos equipos terminan con los mismos puntos, se decide así.</p>
+      ${f.desempatesNota ? `<p class="mt-4 inline-flex items-center gap-2 rounded-lg bg-espera/20 px-3 py-2 text-sm font-medium"><i data-lucide="info" class="size-4"></i>${esc(f.desempatesNota)}</p>` : ""}
     </div>
     <ol class="divide-y divide-niebla border-y border-niebla">${items}</ol>
   </section>`;
@@ -96,7 +95,7 @@ function sala(f) {
     <div class="contenedor grid gap-8 py-14 md:grid-cols-[1fr_1.3fr] md:gap-16 md:py-20">
       <div>
         <h2 id="t-sala" class="font-display text-2xl font-bold sm:text-3xl">Configuración de sala</h2>
-        <p class="mt-3 max-w-md text-tinta-suave">Así se crean las salas en todas las fases.</p>
+        <p class="mt-3 max-w-md text-tinta-suave">Así se juega en todas las fases.</p>
       </div>
       <dl class="border-t-2 border-tinta">${filas}</dl>
     </div>
@@ -108,7 +107,7 @@ export function render(torneo) {
   return [
     encabezadoPagina({
       titulo,
-      resumen: "Etapas, sistema de puntaje, desempates y configuración de sala de la competencia.",
+      resumen: "Cómo se juega, cómo se puntúa, cómo se desempata y cómo se configura la sala.",
     }),
     mapa(f),
     puntaje(f),

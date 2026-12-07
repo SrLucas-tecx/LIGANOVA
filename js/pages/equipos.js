@@ -5,7 +5,7 @@ export const titulo = "Equipos";
 export function render() {
   return paginaPendiente({
     titulo,
-    resumen: "Equipos confirmados por competencia.",
+    resumen: "Equipos confirmados por región, con su logo y su plantilla.",
     sprint: "4",
   });
 }

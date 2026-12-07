@@ -1,4 +1,4 @@
-import { ENLACES } from "../rutas.js";
+import { ENLACES_PIE as ENLACES } from "../rutas.js";
 import { esc } from "../utils/html.js";
 import { logo } from "./logo.js";
 

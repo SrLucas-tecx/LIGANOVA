@@ -5,7 +5,10 @@ export const ENLACES = [
   { ruta: "calendario", texto: "Calendario" },
   { ruta: "equipos", texto: "Equipos" },
   { ruta: "tablas", texto: "Tablas" },
-  { ruta: "bracket", texto: "Bracket" },
+  { ruta: "jugadores", texto: "Jugadores" },
   { ruta: "reglamento", texto: "Reglamento" },
   { ruta: "assets", texto: "Assets" },
 ];
+
+// El pie de página suma Inscripciones, que en el navbar es el botón principal.
+export const ENLACES_PIE = [...ENLACES, { ruta: "inscripciones", texto: "Inscripciones" }];

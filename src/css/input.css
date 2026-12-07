@@ -1,8 +1,8 @@
-@import "tailwindcss";
+@import "tailwindcss" source(none);
 
 /* Tailwind v4 escanea estas rutas buscando clases. */
-@source "../../public";
-@source not "../../public/css";
+@source "../../index.html";
+@source "../../js";
 
 /* Tokens de diseño de LigaNova. Aquí se cambian colores y tipografías. */
 @theme {

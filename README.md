@@ -1,46 +1,48 @@
-<<<<<<< HEAD
 # LigaNova (frontend)
 
-Web de clasificación de torneos. Esta primera versión es solo frontend: HTML, CSS (Tailwind v4) y JavaScript modular, sin backend.
+Web de torneos de Free Fire con clasificación por región. Esta versión es solo frontend: HTML, CSS (Tailwind v4) y JavaScript modular, sin backend. Los cambios por sprint están en `CAMBIOS.md`.
 
-## Cómo arrancar
+## Cómo arrancar en tu computadora
 
 1. Instala las dependencias: `npm install`
 2. En una terminal, compila el CSS en vivo: `npm run dev`
 3. En otra terminal, abre el sitio: `npm run serve`
 
-Abre la dirección que muestra la segunda terminal. No abras `index.html` con doble clic: los módulos y los JSON necesitan un servidor local (también sirve la extensión Live Server de VS Code apuntando a `public/`).
+No abras `index.html` con doble clic: los módulos y los JSON necesitan un servidor local (también sirve la extensión Live Server de VS Code).
 
-`public/css/output.css` ya viene compilado, así que el sitio se ve bien desde el primer momento. `npm run dev` lo regenera cada vez que cambias clases.
+`css/output.css` ya viene compilado, así que el sitio se ve bien desde el primer momento.
+
+## Publicarlo en GitHub Pages
+
+1. Crea un repositorio en GitHub y sube el **contenido** de esta carpeta, de modo que `index.html` quede en la raíz del repositorio.
+2. Ve a Settings, luego Pages.
+3. En "Build and deployment" elige "Deploy from a branch", rama `main` y carpeta `/ (root)`.
+4. En un par de minutos la web queda en `https://tu-usuario.github.io/nombre-del-repo/`.
+
+Si cambias clases de Tailwind, corre `npm run build` y sube también el nuevo `css/output.css`.
 
 ## Estructura
 
-- `public/`: lo que se publica (index.html, css, js, img, data).
-- `src/css/input.css`: fuente de Tailwind. Los colores y tipografías están en el bloque `@theme`.
-- `public/js/api.js`: único archivo que lee datos. Cuando exista el backend, solo se cambia este.
-- `public/data/torneo.json`: datos de ejemplo del torneo. Edítalos para ver cambios en la web.
-- `public/js/pages/`: una página por sección. Las que dicen "se construye en el sprint N" son provisionales.
-- `public/js/components/`: piezas reutilizables (navbar, footer, hero, tabla de posiciones).
+- `index.html`, `css/`, `js/`, `data/`, `img/`, `logos/`: lo que se publica.
+- `src/css/input.css`: fuente de Tailwind. Colores y tipografías están en el bloque `@theme`.
+- `js/api.js`: único archivo que lee o envía datos. Cuando exista el backend, solo se cambia este.
+- `data/torneo.json`: datos de ejemplo (regiones, reglas, puntaje, reglamento, tablas).
+- `js/pages/`: una página por sección. `js/components/`: piezas reutilizables.
+- `js/utils/validaciones.js`: reglas del registro de equipos.
 
-## Iconos
+## Iconos y fuentes
 
-Lucide, cargado por CDN con versión fija en `index.html`. Se usan así: `<i data-lucide="trophy"></i>`. Catálogo: https://lucide.dev/icons
+Los iconos son Lucide y las fuentes son de Google Fonts, ambos cargados por internet desde `index.html`. Sin conexión se ve el sitio, pero sin iconos ni tipografías propias.
 
 ## Sprints del frontend
 
 1. Estructura, Tailwind y portada. Hecho.
 2. Formato, Reglamento y Assets. Hecho.
-3. Inscripciones, con el formulario y sus validaciones.
-4. Equipos.
+3. Inscripciones con formulario y validaciones. Hecho.
+4. Equipos por región.
 5. Calendario con selector de zona horaria.
-6. Tablas con cálculo de puntaje y desempates.
-7. Bracket.
+6. Tablas por región con cálculo de puntaje.
+8. Jugadores (estadísticas individuales).
+9. Paneles de capitán y staff (maqueta).
 
-## Notas del sprint 2
-
-- Los puntos por posición de `formato.puntosPorPosicion` son de ejemplo: cámbialos por los oficiales en `public/data/torneo.json`.
-- El reglamento se edita en el mismo JSON. Si pones la ruta de un PDF en `reglamento.pdf`, aparece el botón de descarga.
-- Los logos de `public/logos/` son provisionales. En los SVG el texto usa una fuente de respaldo: para el logo final conviene convertir el texto a trazos.
-=======
-# LIGANOVA
->>>>>>> 1f5ea23d7451a946cd34776986018a6febf87057
+Después del visto bueno de la organización empieza el backend.

@@ -11,3 +11,10 @@ async function leerJSON(nombre) {
 }
 
 export const cargarTorneo = () => leerJSON("torneo");
+
+// Sprint 3: el registro todavía no se envía a ningún servidor.
+// Cuando exista el backend, aquí irá un POST multipart a /api/equipos con el logo incluido.
+export async function enviarRegistro(datos) {
+  await new Promise((resolver) => setTimeout(resolver, 400));
+  return { ok: true, simulado: true, equipo: datos.equipo };
+}
