@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" role="img" aria-label="LigaNova">
+  <rect x="2" y="26" width="9" height="18" rx="2" fill="#0f1f3a"/>
+  <rect x="16" y="15" width="9" height="29" rx="2" fill="#0f1f3a"/>
+  <rect x="30" y="3" width="9" height="41" rx="2" fill="#ff4f2b"/>
+  <text x="52" y="37" font-family="Bricolage Grotesque, Arial, sans-serif" font-size="34" font-weight="700" letter-spacing="-0.7" fill="#0f1f3a">LigaNova</text>
+</svg>

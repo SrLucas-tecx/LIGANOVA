@@ -1,0 +1,115 @@
+@import "tailwindcss";
+
+/* Tailwind v4 escanea estas rutas buscando clases. */
+@source "../../public";
+@source not "../../public/css";
+
+/* Tokens de diseño de LigaNova. Aquí se cambian colores y tipografías. */
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+
+  --color-papel: #f4f6fa;
+  --color-tinta: #0f1f3a;
+  --color-tinta-suave: #51607a;
+  --color-niebla: #dce2ee;
+  --color-senal: #ff4f2b;
+  --color-senal-claro: #ff6a4a;
+  --color-senal-oscuro: #c8320f;
+  --color-ascenso: #0e9f6e;
+  --color-ascenso-oscuro: #0a7a54;
+  --color-espera: #f5a524;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    background-color: var(--color-papel);
+    color: var(--color-tinta);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    letter-spacing: -0.02em;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-senal);
+    outline-offset: 2px;
+  }
+  main:focus {
+    outline: none;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+@layer components {
+  .contenedor {
+    margin-inline: auto;
+    width: 100%;
+    max-width: 72rem;
+    padding-inline: 1.25rem;
+  }
+  @media (min-width: 40rem) {
+    .contenedor {
+      padding-inline: 2rem;
+    }
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: 0.5rem;
+    padding: 0.75rem 1.25rem;
+    font-weight: 600;
+    line-height: 1.25;
+    transition: background-color 0.15s, color 0.15s;
+  }
+  .btn-primario {
+    background-color: var(--color-senal);
+    color: var(--color-tinta);
+  }
+  .btn-primario:hover {
+    background-color: var(--color-senal-claro);
+  }
+  .btn-secundario {
+    border: 2px solid var(--color-tinta);
+    color: var(--color-tinta);
+  }
+  .btn-secundario:hover {
+    background-color: var(--color-tinta);
+    color: var(--color-papel);
+  }
+
+  /* Único momento animado de la página: la tabla de la portada sube fila por fila. */
+  .fila-sube {
+    animation: subir 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+    animation-delay: calc(var(--i, 0) * 70ms);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .fila-sube {
+      animation: none;
+    }
+  }
+}
+
+@keyframes subir {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}

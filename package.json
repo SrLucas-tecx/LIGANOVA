@@ -1,0 +1,15 @@
+{
+  "name": "liganova",
+  "version": "0.1.0",
+  "private": true,
+  "description": "LigaNova: web de clasificación de torneos (frontend)",
+  "scripts": {
+    "dev": "tailwindcss -i ./src/css/input.css -o ./public/css/output.css --watch",
+    "build": "tailwindcss -i ./src/css/input.css -o ./public/css/output.css --minify",
+    "serve": "npx serve public"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.0.0",
+    "tailwindcss": "^4.0.0"
+  }
+}

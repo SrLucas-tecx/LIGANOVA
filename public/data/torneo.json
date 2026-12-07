@@ -1,0 +1,341 @@
+{
+  "marca": "LigaNova",
+  "nombre": "Liga de Ascenso",
+  "edicion": "2027",
+  "descripcion": "La competición de segunda división que reparte plazas a la Serie de Promoción. Seis competencias nacionales, dos regionales y diez cupos en juego.",
+  "contacto": "contacto@liganova.example",
+  "inscripciones": {
+    "resumen": "11 al 13 de enero",
+    "apertura": "Lunes 11 de enero",
+    "horaApertura": "14:00 en Argentina, 11:00 en México",
+    "cierre": "Miércoles 13 de enero",
+    "plataforma": "Formulario oficial",
+    "plataformaNota": "El enlace se publica en las redes y en los grupos de los managers.",
+    "cupos": "192 equipos por competencia",
+    "cuposNota": "96 en Chile. Los demás quedan en lista de espera."
+  },
+  "competencias": [
+    {
+      "id": "arg",
+      "nombre": "Argentina",
+      "region": "Sur",
+      "equipos": 192
+    },
+    {
+      "id": "chi",
+      "nombre": "Chile",
+      "region": "Sur",
+      "equipos": 96,
+      "nota": "Arranca con 96 equipos y juega 3 fases."
+    },
+    {
+      "id": "per",
+      "nombre": "Perú",
+      "region": "Sur",
+      "equipos": 192
+    },
+    {
+      "id": "mex",
+      "nombre": "México",
+      "region": "Norte",
+      "equipos": 192
+    },
+    {
+      "id": "col",
+      "nombre": "Colombia",
+      "region": "Norte",
+      "equipos": 192
+    },
+    {
+      "id": "car",
+      "nombre": "Caribe",
+      "region": "Norte",
+      "equipos": 192,
+      "nota": "Reúne a los países del Norte sin competencia propia."
+    }
+  ],
+  "etapas": [
+    {
+      "titulo": "Fase 1",
+      "texto": "192 equipos en 16 grupos. Avanza el top 6 de cada grupo."
+    },
+    {
+      "titulo": "Fase 2",
+      "texto": "8 grupos."
+    },
+    {
+      "titulo": "Fase 3",
+      "texto": "4 grupos."
+    },
+    {
+      "titulo": "Fase 4",
+      "texto": "Final nacional. El top 4 se clasifica al Regional."
+    },
+    {
+      "titulo": "Regional",
+      "texto": "Sur y Norte por separado. El top 5 de cada región sube a la Serie de Promoción."
+    }
+  ],
+  "regional": {
+    "texto": "La gran final de cada región reúne a los mejores de cada nación.",
+    "datos": [
+      {
+        "etiqueta": "Equipos por región",
+        "valor": "12"
+      },
+      {
+        "etiqueta": "Representantes por nación",
+        "valor": "4"
+      },
+      {
+        "etiqueta": "Jornadas",
+        "valor": "4 de 6 salas"
+      },
+      {
+        "etiqueta": "Cupos a la Serie de Promoción",
+        "valor": "5 por región"
+      }
+    ]
+  },
+  "puntaje": {
+    "texto": "Cada partida suma puntos por la posición final y 1 punto extra por cada eliminación."
+  },
+  "agenda": [
+    {
+      "fecha": "2027-01-11",
+      "corta": "11 ene",
+      "titulo": "Abren las inscripciones"
+    },
+    {
+      "fecha": "2027-01-13",
+      "corta": "13 ene",
+      "titulo": "Cierran las inscripciones"
+    },
+    {
+      "fecha": "2027-01-14",
+      "corta": "14 ene",
+      "titulo": "Respuesta a los managers"
+    },
+    {
+      "fecha": "2027-01-18",
+      "corta": "18 ene",
+      "titulo": "Comienza la Fase 1"
+    }
+  ],
+  "redes": [
+    {
+      "nombre": "Instagram",
+      "url": "https://www.instagram.com/"
+    },
+    {
+      "nombre": "YouTube",
+      "url": "https://www.youtube.com/"
+    },
+    {
+      "nombre": "Discord",
+      "url": "https://discord.com/"
+    },
+    {
+      "nombre": "WhatsApp",
+      "url": "https://www.whatsapp.com/"
+    }
+  ],
+  "tablaDemo": {
+    "titulo": "Fase 4, Grupo A",
+    "nota": "Datos de ejemplo",
+    "lineaAscenso": 5,
+    "filas": [
+      {
+        "equipo": "Rayo Sur",
+        "pais": "ARG",
+        "booyahs": 5,
+        "kills": 74,
+        "puntos": 212
+      },
+      {
+        "equipo": "Cóndor FC",
+        "pais": "PER",
+        "booyahs": 4,
+        "kills": 69,
+        "puntos": 201
+      },
+      {
+        "equipo": "Jaguar Pro",
+        "pais": "MEX",
+        "booyahs": 4,
+        "kills": 66,
+        "puntos": 195
+      },
+      {
+        "equipo": "Alba Team",
+        "pais": "COL",
+        "booyahs": 3,
+        "kills": 61,
+        "puntos": 188
+      },
+      {
+        "equipo": "Volcán",
+        "pais": "CHI",
+        "booyahs": 3,
+        "kills": 58,
+        "puntos": 181
+      },
+      {
+        "equipo": "Tormenta",
+        "pais": "ARG",
+        "booyahs": 2,
+        "kills": 60,
+        "puntos": 176
+      },
+      {
+        "equipo": "Nómada",
+        "pais": "MEX",
+        "booyahs": 2,
+        "kills": 52,
+        "puntos": 163
+      },
+      {
+        "equipo": "Delta Cinco",
+        "pais": "CAR",
+        "booyahs": 1,
+        "kills": 49,
+        "puntos": 150
+      }
+    ]
+  },
+  "formato": {
+    "intro": "Cinco etapas por competencia. Cada nación manda a sus mejores equipos a un Regional, y de ahí salen los cupos a la Serie de Promoción.",
+    "mapa": [
+      "Competencias nacionales",
+      "Fase 1",
+      "Fase 2",
+      "Fase 3",
+      "Fase 4",
+      "Regional",
+      "Serie de Promoción"
+    ],
+    "puntosPorPosicion": [
+      12,
+      9,
+      8,
+      7,
+      6,
+      5,
+      4,
+      3,
+      2,
+      1,
+      0,
+      0
+    ],
+    "puntosPorKill": 1,
+    "puntajeNota": "Valores de ejemplo. Reemplázalos con los puntos oficiales de tu torneo.",
+    "desempates": [
+      "Suma total de Booyahs",
+      "Suma total de eliminaciones (kills)",
+      "Posición obtenida en la última sala de la fase"
+    ],
+    "sala": [
+      {
+        "etiqueta": "Formato",
+        "valor": "Liga"
+      },
+      {
+        "etiqueta": "Modo",
+        "valor": "Escuadras"
+      },
+      {
+        "etiqueta": "Lista de suministros",
+        "valor": "Modo Esports"
+      },
+      {
+        "etiqueta": "Máximo de jugadores",
+        "valor": "48"
+      },
+      {
+        "etiqueta": "Dispositivos",
+        "valor": "Solo móviles. Emuladores, moviladores y tablets están prohibidos."
+      }
+    ]
+  },
+  "reglamento": {
+    "pdf": null,
+    "actualizacion": {
+      "fecha": "2027-01-08",
+      "corta": "8 ene 2027",
+      "titulo": "Reglamento actualizado",
+      "texto": "Se ajustaron estos puntos. El resto se mantiene igual.",
+      "puntos": [
+        {
+          "clave": "Edad mínima",
+          "texto": "16 años cumplidos antes del inicio de la competencia."
+        },
+        {
+          "clave": "Cupos",
+          "texto": "Cada competencia pasa a 192 equipos. Chile se mantiene en 96."
+        },
+        {
+          "clave": "Horarios",
+          "texto": "Las sesiones empiezan a las 15:00 hora de la competencia."
+        }
+      ]
+    },
+    "secciones": [
+      {
+        "titulo": "Edad e identidad",
+        "texto": "Los jugadores deben ser mayores de 16 años. Todos presentan un documento de identidad durante la verificación. Dar información falsa o suplantar a otra persona significa descalificación inmediata."
+      },
+      {
+        "titulo": "Roster",
+        "texto": "Cada equipo tiene entre 5 y 6 jugadores. En cada partida juegan al menos 4. Cada jugador usa su propia cuenta y no puede estar en más de un equipo de la misma competencia."
+      },
+      {
+        "titulo": "Nacionalidad",
+        "texto": "Al menos 3 jugadores deben ser de la nacionalidad de la competencia en la que se registra el equipo. En cada partida, mínimo 2 de los 4 jugadores en sala cumplen esa condición."
+      },
+      {
+        "titulo": "Cupos y lista de espera",
+        "texto": "Los registros se revisan en orden de llegada hasta completar los cupos. Los equipos adicionales quedan en lista de espera y ocupan los lugares que se liberen."
+      },
+      {
+        "titulo": "Nombres de equipo y de jugador",
+        "texto": "Deben ser únicos, no ofensivos y de máximo 11 caracteres."
+      },
+      {
+        "titulo": "Puntaje y desempates",
+        "texto": "Cada partida suma puntos por posición y 1 punto por cada eliminación. Si hay empate al final de una etapa, se decide por Booyahs, luego por kills y luego por la posición en la última sala."
+      },
+      {
+        "titulo": "Sanciones",
+        "texto": "La administración de la liga se reserva el derecho de interpretar el reglamento, modificarlo y aplicar sanciones. Los cambios se avisan por los canales oficiales."
+      }
+    ]
+  },
+  "assets": [
+    {
+      "nombre": "Logo principal",
+      "archivo": "logos/liganova-logo.svg",
+      "formato": "SVG",
+      "fondo": "claro"
+    },
+    {
+      "nombre": "Logo en negro",
+      "archivo": "logos/liganova-logo-negro.svg",
+      "formato": "SVG",
+      "fondo": "claro"
+    },
+    {
+      "nombre": "Logo en blanco",
+      "archivo": "logos/liganova-logo-blanco.svg",
+      "formato": "SVG",
+      "fondo": "oscuro"
+    },
+    {
+      "nombre": "Isotipo",
+      "archivo": "logos/liganova-isotipo.svg",
+      "formato": "SVG",
+      "fondo": "claro"
+    }
+  ],
+  "assetsZip": "logos/liganova-logos.zip"
+}
