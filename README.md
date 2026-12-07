@@ -39,8 +39,8 @@ Los iconos son Lucide y las fuentes son de Google Fonts, ambos cargados por inte
 1. Estructura, Tailwind y portada. Hecho.
 2. Formato, Reglamento y Assets. Hecho.
 3. Inscripciones con formulario y validaciones. Hecho.
-4. Equipos por región.
-5. Calendario con selector de zona horaria.
+4. Equipos por región. Hecho.
+5. Calendario con selector de zona horaria. Hecho.
 6. Tablas por región con cálculo de puntaje.
 8. Jugadores (estadísticas individuales).
 9. Paneles de capitán y staff (maqueta).

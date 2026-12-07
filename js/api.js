@@ -18,3 +18,9 @@ export async function enviarRegistro(datos) {
   await new Promise((resolver) => setTimeout(resolver, 400));
   return { ok: true, simulado: true, equipo: datos.equipo };
 }
+
+// Sprint 4: equipos registrados. Con backend será GET /api/equipos (sin datos personales).
+export const cargarEquipos = () => leerJSON("equipos");
+
+// Sprint 5: calendario de salas por región. Con backend será GET /api/calendario.
+export const cargarCalendario = () => leerJSON("calendario");

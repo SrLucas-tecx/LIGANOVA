@@ -1,0 +1,2080 @@
+{
+ "equipos": [
+  {
+   "id": "eeuu-01",
+   "nombre": "Liberty Five",
+   "region": "eeuu",
+   "pais": "USA",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "RexKing",
+     "rol": "Francotirador",
+     "pais": "USA",
+     "titular": true
+    },
+    {
+     "ign": "FlashOk",
+     "rol": "IGL",
+     "pais": "USA",
+     "titular": true
+    },
+    {
+     "ign": "NovaFF",
+     "rol": "Rusher",
+     "pais": "USA",
+     "titular": true
+    },
+    {
+     "ign": "Shadow01",
+     "rol": "Soporte",
+     "pais": "USA",
+     "titular": true
+    },
+    {
+     "ign": "TitanOk",
+     "rol": "Granadero",
+     "pais": "USA",
+     "titular": false
+    },
+    {
+     "ign": "NitroMX",
+     "rol": "Rusher",
+     "pais": "USA",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "eeuu-02",
+   "nombre": "Maple Squad",
+   "region": "eeuu",
+   "pais": "CAN",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "KiraOk",
+     "rol": "Soporte",
+     "pais": "CAN",
+     "titular": true
+    },
+    {
+     "ign": "NitroX",
+     "rol": "Rusher",
+     "pais": "CAN",
+     "titular": true
+    },
+    {
+     "ign": "KiraTv",
+     "rol": "IGL",
+     "pais": "CAN",
+     "titular": true
+    },
+    {
+     "ign": "ViperZero",
+     "rol": "Granadero",
+     "pais": "CAN",
+     "titular": true
+    },
+    {
+     "ign": "KiraKing",
+     "rol": "Francotirador",
+     "pais": "USA",
+     "titular": false
+    },
+    {
+     "ign": "LoboOk",
+     "rol": "Francotirador",
+     "pais": "JAM",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "eeuu-03",
+   "nombre": "Caribe FC",
+   "region": "eeuu",
+   "pais": "DOM",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "RayoMX",
+     "rol": "Soporte",
+     "pais": "DOM",
+     "titular": true
+    },
+    {
+     "ign": "NovaMX",
+     "rol": "IGL",
+     "pais": "DOM",
+     "titular": true
+    },
+    {
+     "ign": "Viper01",
+     "rol": "Granadero",
+     "pais": "DOM",
+     "titular": true
+    },
+    {
+     "ign": "RayoZero",
+     "rol": "Rusher",
+     "pais": "DOM",
+     "titular": true
+    },
+    {
+     "ign": "AlphaZero",
+     "rol": "Soporte",
+     "pais": "CAN",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "eeuu-04",
+   "nombre": "Eagle Crew",
+   "region": "eeuu",
+   "pais": "USA",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "ToxicZero",
+     "rol": "Francotirador",
+     "pais": "USA",
+     "titular": true
+    },
+    {
+     "ign": "Mega01",
+     "rol": "Granadero",
+     "pais": "USA",
+     "titular": true
+    },
+    {
+     "ign": "Cobra77",
+     "rol": "Rusher",
+     "pais": "USA",
+     "titular": true
+    },
+    {
+     "ign": "DanteKing",
+     "rol": "Soporte",
+     "pais": "USA",
+     "titular": true
+    },
+    {
+     "ign": "FrostTv",
+     "rol": "Rusher",
+     "pais": "DOM",
+     "titular": false
+    },
+    {
+     "ign": "TitoTv",
+     "rol": "IGL",
+     "pais": "USA",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "eeuu-05",
+   "nombre": "Isla Roja",
+   "region": "eeuu",
+   "pais": "JAM",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "ViperFF",
+     "rol": "Francotirador",
+     "pais": "JAM",
+     "titular": true
+    },
+    {
+     "ign": "ViperOk",
+     "rol": "Rusher",
+     "pais": "JAM",
+     "titular": true
+    },
+    {
+     "ign": "FrostFF",
+     "rol": "Granadero",
+     "pais": "JAM",
+     "titular": true
+    },
+    {
+     "ign": "PixelJr",
+     "rol": "Soporte",
+     "pais": "JAM",
+     "titular": true
+    },
+    {
+     "ign": "FlashFF",
+     "rol": "IGL",
+     "pais": "DOM",
+     "titular": false
+    },
+    {
+     "ign": "PixelMX",
+     "rol": "IGL",
+     "pais": "DOM",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "eeuu-06",
+   "nombre": "Frost Wolves",
+   "region": "eeuu",
+   "pais": "CAN",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "TitoJr",
+     "rol": "Granadero",
+     "pais": "CAN",
+     "titular": true
+    },
+    {
+     "ign": "FlashJr",
+     "rol": "IGL",
+     "pais": "CAN",
+     "titular": true
+    },
+    {
+     "ign": "NinjaJr",
+     "rol": "Rusher",
+     "pais": "CAN",
+     "titular": true
+    },
+    {
+     "ign": "TitanHD",
+     "rol": "Soporte",
+     "pais": "CAN",
+     "titular": true
+    },
+    {
+     "ign": "Titan77",
+     "rol": "Soporte",
+     "pais": "JAM",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "eeuu-07",
+   "nombre": "Capital Ops",
+   "region": "eeuu",
+   "pais": "USA",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "NitroJr",
+     "rol": "Rusher",
+     "pais": "USA",
+     "titular": true
+    },
+    {
+     "ign": "AlphaKing",
+     "rol": "Soporte",
+     "pais": "USA",
+     "titular": true
+    },
+    {
+     "ign": "PixelHD",
+     "rol": "IGL",
+     "pais": "USA",
+     "titular": true
+    },
+    {
+     "ign": "CobraPro",
+     "rol": "Granadero",
+     "pais": "USA",
+     "titular": true
+    }
+   ]
+  },
+  {
+   "id": "eeuu-08",
+   "nombre": "Coral Kings",
+   "region": "eeuu",
+   "pais": "DOM",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "CobraOk",
+     "rol": "Rusher",
+     "pais": "DOM",
+     "titular": true
+    },
+    {
+     "ign": "Rex77",
+     "rol": "IGL",
+     "pais": "DOM",
+     "titular": true
+    },
+    {
+     "ign": "CobraFF",
+     "rol": "Francotirador",
+     "pais": "DOM",
+     "titular": true
+    },
+    {
+     "ign": "Pixel01",
+     "rol": "Granadero",
+     "pais": "DOM",
+     "titular": true
+    }
+   ]
+  },
+  {
+   "id": "eeuu-09",
+   "nombre": "Aurora Boreal",
+   "region": "eeuu",
+   "pais": "CAN",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "GhostMX",
+     "rol": "Rusher",
+     "pais": "CAN",
+     "titular": true
+    },
+    {
+     "ign": "Dante01",
+     "rol": "Francotirador",
+     "pais": "CAN",
+     "titular": true
+    },
+    {
+     "ign": "Toxic77",
+     "rol": "Soporte",
+     "pais": "CAN",
+     "titular": true
+    },
+    {
+     "ign": "Zen01",
+     "rol": "Granadero",
+     "pais": "CAN",
+     "titular": true
+    }
+   ]
+  },
+  {
+   "id": "eeuu-10",
+   "nombre": "Bayou Boys",
+   "region": "eeuu",
+   "pais": "USA",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "LoboPro",
+     "rol": "Soporte",
+     "pais": "USA",
+     "titular": true
+    },
+    {
+     "ign": "Alpha77",
+     "rol": "Rusher",
+     "pais": "USA",
+     "titular": true
+    },
+    {
+     "ign": "ZenZero",
+     "rol": "Granadero",
+     "pais": "USA",
+     "titular": true
+    },
+    {
+     "ign": "MegaMX",
+     "rol": "Francotirador",
+     "pais": "USA",
+     "titular": true
+    },
+    {
+     "ign": "BlazeZero",
+     "rol": "Granadero",
+     "pais": "USA",
+     "titular": false
+    },
+    {
+     "ign": "BlazePro",
+     "rol": "Francotirador",
+     "pais": "USA",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "eeuu-11",
+   "nombre": "Polar Fox",
+   "region": "eeuu",
+   "pais": "CAN",
+   "logo": null,
+   "estado": "espera",
+   "orden": 1,
+   "jugadores": [
+    {
+     "ign": "Rayo77",
+     "rol": "Granadero",
+     "pais": "CAN",
+     "titular": true
+    },
+    {
+     "ign": "GhostZero",
+     "rol": "Francotirador",
+     "pais": "CAN",
+     "titular": true
+    },
+    {
+     "ign": "PixelPro",
+     "rol": "Soporte",
+     "pais": "CAN",
+     "titular": true
+    },
+    {
+     "ign": "NovaOk",
+     "rol": "Rusher",
+     "pais": "CAN",
+     "titular": true
+    }
+   ]
+  },
+  {
+   "id": "eeuu-12",
+   "nombre": "Isla Verde",
+   "region": "eeuu",
+   "pais": "DOM",
+   "logo": null,
+   "estado": "espera",
+   "orden": 2,
+   "jugadores": [
+    {
+     "ign": "ZenOk",
+     "rol": "Soporte",
+     "pais": "DOM",
+     "titular": true
+    },
+    {
+     "ign": "Rayo01",
+     "rol": "Granadero",
+     "pais": "DOM",
+     "titular": true
+    },
+    {
+     "ign": "Ghost01",
+     "rol": "Francotirador",
+     "pais": "DOM",
+     "titular": true
+    },
+    {
+     "ign": "GhostTv",
+     "rol": "IGL",
+     "pais": "DOM",
+     "titular": true
+    },
+    {
+     "ign": "Nitro77",
+     "rol": "Granadero",
+     "pais": "DOM",
+     "titular": false
+    },
+    {
+     "ign": "TurboKing",
+     "rol": "Rusher",
+     "pais": "DOM",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "norte-01",
+   "nombre": "Jaguar Pro",
+   "region": "norte",
+   "pais": "MEX",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "TitanX",
+     "rol": "Granadero",
+     "pais": "MEX",
+     "titular": true
+    },
+    {
+     "ign": "LoboJr",
+     "rol": "Francotirador",
+     "pais": "MEX",
+     "titular": true
+    },
+    {
+     "ign": "DanteFF",
+     "rol": "Soporte",
+     "pais": "MEX",
+     "titular": true
+    },
+    {
+     "ign": "PixelFF",
+     "rol": "IGL",
+     "pais": "MEX",
+     "titular": true
+    }
+   ]
+  },
+  {
+   "id": "norte-02",
+   "nombre": "Volcán",
+   "region": "norte",
+   "pais": "COL",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "ToxicTv",
+     "rol": "Soporte",
+     "pais": "COL",
+     "titular": true
+    },
+    {
+     "ign": "BlazeJr",
+     "rol": "Rusher",
+     "pais": "COL",
+     "titular": true
+    },
+    {
+     "ign": "GhostHD",
+     "rol": "Granadero",
+     "pais": "COL",
+     "titular": true
+    },
+    {
+     "ign": "ToxicHD",
+     "rol": "IGL",
+     "pais": "COL",
+     "titular": true
+    },
+    {
+     "ign": "RexZero",
+     "rol": "Francotirador",
+     "pais": "NIC",
+     "titular": false
+    },
+    {
+     "ign": "TurboJr",
+     "rol": "Rusher",
+     "pais": "COL",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "norte-03",
+   "nombre": "Cóndor Azul",
+   "region": "norte",
+   "pais": "GTM",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "ShadowOk",
+     "rol": "Rusher",
+     "pais": "GTM",
+     "titular": true
+    },
+    {
+     "ign": "AlphaHD",
+     "rol": "Granadero",
+     "pais": "GTM",
+     "titular": true
+    },
+    {
+     "ign": "TitoHD",
+     "rol": "IGL",
+     "pais": "GTM",
+     "titular": true
+    },
+    {
+     "ign": "FlashPro",
+     "rol": "Soporte",
+     "pais": "GTM",
+     "titular": true
+    },
+    {
+     "ign": "DanteMX",
+     "rol": "Rusher",
+     "pais": "GTM",
+     "titular": false
+    },
+    {
+     "ign": "Pixel77",
+     "rol": "Granadero",
+     "pais": "GTM",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "norte-04",
+   "nombre": "Alba Team",
+   "region": "norte",
+   "pais": "MEX",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "ToxicOk",
+     "rol": "Soporte",
+     "pais": "MEX",
+     "titular": true
+    },
+    {
+     "ign": "Viper77",
+     "rol": "Rusher",
+     "pais": "MEX",
+     "titular": true
+    },
+    {
+     "ign": "GhostJr",
+     "rol": "Granadero",
+     "pais": "MEX",
+     "titular": true
+    },
+    {
+     "ign": "LoboHD",
+     "rol": "Francotirador",
+     "pais": "MEX",
+     "titular": true
+    }
+   ]
+  },
+  {
+   "id": "norte-05",
+   "nombre": "Selva Norte",
+   "region": "norte",
+   "pais": "CRC",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "ShadowKing",
+     "rol": "IGL",
+     "pais": "CRC",
+     "titular": true
+    },
+    {
+     "ign": "RayoHD",
+     "rol": "Francotirador",
+     "pais": "CRC",
+     "titular": true
+    },
+    {
+     "ign": "TitanFF",
+     "rol": "Rusher",
+     "pais": "CRC",
+     "titular": true
+    },
+    {
+     "ign": "Alpha01",
+     "rol": "Soporte",
+     "pais": "CRC",
+     "titular": true
+    },
+    {
+     "ign": "SniperOk",
+     "rol": "Granadero",
+     "pais": "GTM",
+     "titular": false
+    },
+    {
+     "ign": "AlphaOk",
+     "rol": "Francotirador",
+     "pais": "CRC",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "norte-06",
+   "nombre": "Pirata MX",
+   "region": "norte",
+   "pais": "ECU",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "KiraPro",
+     "rol": "Rusher",
+     "pais": "ECU",
+     "titular": true
+    },
+    {
+     "ign": "FrostKing",
+     "rol": "Granadero",
+     "pais": "ECU",
+     "titular": true
+    },
+    {
+     "ign": "ShadowMX",
+     "rol": "Francotirador",
+     "pais": "ECU",
+     "titular": true
+    },
+    {
+     "ign": "PixelTv",
+     "rol": "Soporte",
+     "pais": "ECU",
+     "titular": true
+    },
+    {
+     "ign": "CobraJr",
+     "rol": "IGL",
+     "pais": "ECU",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "norte-07",
+   "nombre": "Quetzal",
+   "region": "norte",
+   "pais": "SLV",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "Shadow77",
+     "rol": "Rusher",
+     "pais": "SLV",
+     "titular": true
+    },
+    {
+     "ign": "DanteOk",
+     "rol": "IGL",
+     "pais": "SLV",
+     "titular": true
+    },
+    {
+     "ign": "Kira77",
+     "rol": "Francotirador",
+     "pais": "SLV",
+     "titular": true
+    },
+    {
+     "ign": "Titan01",
+     "rol": "Soporte",
+     "pais": "SLV",
+     "titular": true
+    },
+    {
+     "ign": "KiraJr",
+     "rol": "Francotirador",
+     "pais": "SLV",
+     "titular": false
+    },
+    {
+     "ign": "ToxicJr",
+     "rol": "Soporte",
+     "pais": "SLV",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "norte-08",
+   "nombre": "Trópico",
+   "region": "norte",
+   "pais": "PAN",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "Tito77",
+     "rol": "Francotirador",
+     "pais": "PAN",
+     "titular": true
+    },
+    {
+     "ign": "CobraHD",
+     "rol": "Soporte",
+     "pais": "PAN",
+     "titular": true
+    },
+    {
+     "ign": "FlashTv",
+     "rol": "Granadero",
+     "pais": "PAN",
+     "titular": true
+    },
+    {
+     "ign": "ToxicMX",
+     "rol": "Rusher",
+     "pais": "PAN",
+     "titular": true
+    },
+    {
+     "ign": "FrostZero",
+     "rol": "IGL",
+     "pais": "SLV",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "norte-09",
+   "nombre": "Costa Fuego",
+   "region": "norte",
+   "pais": "HND",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "RexFF",
+     "rol": "Francotirador",
+     "pais": "HND",
+     "titular": true
+    },
+    {
+     "ign": "Blaze77",
+     "rol": "Soporte",
+     "pais": "HND",
+     "titular": true
+    },
+    {
+     "ign": "NinjaFF",
+     "rol": "Granadero",
+     "pais": "HND",
+     "titular": true
+    },
+    {
+     "ign": "NovaJr",
+     "rol": "Rusher",
+     "pais": "HND",
+     "titular": true
+    },
+    {
+     "ign": "ToxicPro",
+     "rol": "Granadero",
+     "pais": "CRC",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "norte-10",
+   "nombre": "Lago Azul",
+   "region": "norte",
+   "pais": "NIC",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "ZenTv",
+     "rol": "Francotirador",
+     "pais": "NIC",
+     "titular": true
+    },
+    {
+     "ign": "Zen77",
+     "rol": "Rusher",
+     "pais": "NIC",
+     "titular": true
+    },
+    {
+     "ign": "RayoJr",
+     "rol": "Granadero",
+     "pais": "NIC",
+     "titular": true
+    },
+    {
+     "ign": "TurboTv",
+     "rol": "IGL",
+     "pais": "NIC",
+     "titular": true
+    },
+    {
+     "ign": "NinjaHD",
+     "rol": "Soporte",
+     "pais": "NIC",
+     "titular": false
+    },
+    {
+     "ign": "SniperPro",
+     "rol": "Rusher",
+     "pais": "NIC",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "norte-11",
+   "nombre": "Ceiba FC",
+   "region": "norte",
+   "pais": "BLZ",
+   "logo": null,
+   "estado": "espera",
+   "orden": 1,
+   "jugadores": [
+    {
+     "ign": "TitanKing",
+     "rol": "Rusher",
+     "pais": "BLZ",
+     "titular": true
+    },
+    {
+     "ign": "ViperPro",
+     "rol": "IGL",
+     "pais": "BLZ",
+     "titular": true
+    },
+    {
+     "ign": "NitroTv",
+     "rol": "Granadero",
+     "pais": "BLZ",
+     "titular": true
+    },
+    {
+     "ign": "LoboZero",
+     "rol": "Soporte",
+     "pais": "BLZ",
+     "titular": true
+    },
+    {
+     "ign": "MegaZero",
+     "rol": "Granadero",
+     "pais": "BLZ",
+     "titular": false
+    },
+    {
+     "ign": "Rex01",
+     "rol": "Soporte",
+     "pais": "BLZ",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "norte-12",
+   "nombre": "Caribe Rojo",
+   "region": "norte",
+   "pais": "VEN",
+   "logo": null,
+   "estado": "espera",
+   "orden": 2,
+   "jugadores": [
+    {
+     "ign": "TurboMX",
+     "rol": "IGL",
+     "pais": "VEN",
+     "titular": true
+    },
+    {
+     "ign": "RexJr",
+     "rol": "Granadero",
+     "pais": "VEN",
+     "titular": true
+    },
+    {
+     "ign": "AlphaX",
+     "rol": "Rusher",
+     "pais": "VEN",
+     "titular": true
+    },
+    {
+     "ign": "Turbo01",
+     "rol": "Francotirador",
+     "pais": "VEN",
+     "titular": true
+    },
+    {
+     "ign": "TitoKing",
+     "rol": "Francotirador",
+     "pais": "COL",
+     "titular": false
+    },
+    {
+     "ign": "ToxicKing",
+     "rol": "IGL",
+     "pais": "CRC",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "sur-01",
+   "nombre": "Rayo Sur",
+   "region": "sur",
+   "pais": "ARG",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "Frost77",
+     "rol": "Granadero",
+     "pais": "ARG",
+     "titular": true
+    },
+    {
+     "ign": "AlphaJr",
+     "rol": "Soporte",
+     "pais": "ARG",
+     "titular": true
+    },
+    {
+     "ign": "ZenHD",
+     "rol": "Francotirador",
+     "pais": "ARG",
+     "titular": true
+    },
+    {
+     "ign": "FrostHD",
+     "rol": "IGL",
+     "pais": "ARG",
+     "titular": true
+    },
+    {
+     "ign": "MegaKing",
+     "rol": "Francotirador",
+     "pais": "ARG",
+     "titular": false
+    },
+    {
+     "ign": "ZenFF",
+     "rol": "Francotirador",
+     "pais": "ARG",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "sur-02",
+   "nombre": "Pampa Gaming",
+   "region": "sur",
+   "pais": "ARG",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "Nitro01",
+     "rol": "IGL",
+     "pais": "ARG",
+     "titular": true
+    },
+    {
+     "ign": "FlashMX",
+     "rol": "Francotirador",
+     "pais": "ARG",
+     "titular": true
+    },
+    {
+     "ign": "Turbo77",
+     "rol": "Rusher",
+     "pais": "ARG",
+     "titular": true
+    },
+    {
+     "ign": "DanteJr",
+     "rol": "Granadero",
+     "pais": "ARG",
+     "titular": true
+    },
+    {
+     "ign": "RayoPro",
+     "rol": "Granadero",
+     "pais": "ARG",
+     "titular": false
+    },
+    {
+     "ign": "LoboMX",
+     "rol": "IGL",
+     "pais": "ARG",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "sur-03",
+   "nombre": "Cóndor FC",
+   "region": "sur",
+   "pais": "PER",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "BlazeOk",
+     "rol": "Francotirador",
+     "pais": "PER",
+     "titular": true
+    },
+    {
+     "ign": "Lobo77",
+     "rol": "Soporte",
+     "pais": "PER",
+     "titular": true
+    },
+    {
+     "ign": "ViperKing",
+     "rol": "IGL",
+     "pais": "PER",
+     "titular": true
+    },
+    {
+     "ign": "RexPro",
+     "rol": "Granadero",
+     "pais": "PER",
+     "titular": true
+    }
+   ]
+  },
+  {
+   "id": "sur-04",
+   "nombre": "Andes Crew",
+   "region": "sur",
+   "pais": "CHL",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "Ninja77",
+     "rol": "Soporte",
+     "pais": "CHL",
+     "titular": true
+    },
+    {
+     "ign": "TitanMX",
+     "rol": "Granadero",
+     "pais": "CHL",
+     "titular": true
+    },
+    {
+     "ign": "TitoPro",
+     "rol": "Rusher",
+     "pais": "CHL",
+     "titular": true
+    },
+    {
+     "ign": "NovaKing",
+     "rol": "IGL",
+     "pais": "CHL",
+     "titular": true
+    },
+    {
+     "ign": "NovaPro",
+     "rol": "Francotirador",
+     "pais": "CHL",
+     "titular": false
+    },
+    {
+     "ign": "BlazeFF",
+     "rol": "Francotirador",
+     "pais": "ARG",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "sur-05",
+   "nombre": "Tormenta",
+   "region": "sur",
+   "pais": "ARG",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "NitroOk",
+     "rol": "Francotirador",
+     "pais": "ARG",
+     "titular": true
+    },
+    {
+     "ign": "NinjaMX",
+     "rol": "IGL",
+     "pais": "ARG",
+     "titular": true
+    },
+    {
+     "ign": "TitanPro",
+     "rol": "Rusher",
+     "pais": "ARG",
+     "titular": true
+    },
+    {
+     "ign": "RayoTv",
+     "rol": "Soporte",
+     "pais": "ARG",
+     "titular": true
+    },
+    {
+     "ign": "SniperTv",
+     "rol": "Granadero",
+     "pais": "BOL",
+     "titular": false
+    },
+    {
+     "ign": "BlazeMX",
+     "rol": "Rusher",
+     "pais": "ARG",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "sur-06",
+   "nombre": "Nómada",
+   "region": "sur",
+   "pais": "URY",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "LoboFF",
+     "rol": "IGL",
+     "pais": "URY",
+     "titular": true
+    },
+    {
+     "ign": "NitroFF",
+     "rol": "Soporte",
+     "pais": "URY",
+     "titular": true
+    },
+    {
+     "ign": "RayoOk",
+     "rol": "Granadero",
+     "pais": "URY",
+     "titular": true
+    },
+    {
+     "ign": "Sniper77",
+     "rol": "Rusher",
+     "pais": "URY",
+     "titular": true
+    }
+   ]
+  },
+  {
+   "id": "sur-07",
+   "nombre": "Patagonia",
+   "region": "sur",
+   "pais": "CHL",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "AlphaPro",
+     "rol": "Francotirador",
+     "pais": "CHL",
+     "titular": true
+    },
+    {
+     "ign": "NinjaKing",
+     "rol": "Rusher",
+     "pais": "CHL",
+     "titular": true
+    },
+    {
+     "ign": "AlphaFF",
+     "rol": "Soporte",
+     "pais": "CHL",
+     "titular": true
+    },
+    {
+     "ign": "AlphaTv",
+     "rol": "IGL",
+     "pais": "CHL",
+     "titular": true
+    },
+    {
+     "ign": "NitroPro",
+     "rol": "Rusher",
+     "pais": "CHL",
+     "titular": false
+    },
+    {
+     "ign": "ShadowJr",
+     "rol": "Granadero",
+     "pais": "ARG",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "sur-08",
+   "nombre": "Guaraní",
+   "region": "sur",
+   "pais": "PRY",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "FlashHD",
+     "rol": "IGL",
+     "pais": "PRY",
+     "titular": true
+    },
+    {
+     "ign": "CobraZero",
+     "rol": "Soporte",
+     "pais": "PRY",
+     "titular": true
+    },
+    {
+     "ign": "ShadowHD",
+     "rol": "Rusher",
+     "pais": "PRY",
+     "titular": true
+    },
+    {
+     "ign": "NinjaPro",
+     "rol": "Granadero",
+     "pais": "PRY",
+     "titular": true
+    },
+    {
+     "ign": "NinjaZero",
+     "rol": "Rusher",
+     "pais": "PRY",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "sur-09",
+   "nombre": "Altiplano",
+   "region": "sur",
+   "pais": "BOL",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "CobraMX",
+     "rol": "IGL",
+     "pais": "BOL",
+     "titular": true
+    },
+    {
+     "ign": "ViperJr",
+     "rol": "Soporte",
+     "pais": "BOL",
+     "titular": true
+    },
+    {
+     "ign": "RexMX",
+     "rol": "Granadero",
+     "pais": "BOL",
+     "titular": true
+    },
+    {
+     "ign": "PixelX",
+     "rol": "Rusher",
+     "pais": "BOL",
+     "titular": true
+    },
+    {
+     "ign": "NinjaOk",
+     "rol": "IGL",
+     "pais": "CHL",
+     "titular": false
+    },
+    {
+     "ign": "AlphaMX",
+     "rol": "Soporte",
+     "pais": "BOL",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "sur-10",
+   "nombre": "Quilla",
+   "region": "sur",
+   "pais": "PER",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "ViperX",
+     "rol": "Francotirador",
+     "pais": "PER",
+     "titular": true
+    },
+    {
+     "ign": "NinjaTv",
+     "rol": "Soporte",
+     "pais": "PER",
+     "titular": true
+    },
+    {
+     "ign": "PixelOk",
+     "rol": "Granadero",
+     "pais": "PER",
+     "titular": true
+    },
+    {
+     "ign": "TurboPro",
+     "rol": "Rusher",
+     "pais": "PER",
+     "titular": true
+    },
+    {
+     "ign": "Sniper01",
+     "rol": "Rusher",
+     "pais": "ARG",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "sur-11",
+   "nombre": "Río Plata",
+   "region": "sur",
+   "pais": "URY",
+   "logo": null,
+   "estado": "espera",
+   "orden": 1,
+   "jugadores": [
+    {
+     "ign": "SniperHD",
+     "rol": "Rusher",
+     "pais": "URY",
+     "titular": true
+    },
+    {
+     "ign": "SniperFF",
+     "rol": "IGL",
+     "pais": "URY",
+     "titular": true
+    },
+    {
+     "ign": "ShadowZero",
+     "rol": "Francotirador",
+     "pais": "URY",
+     "titular": true
+    },
+    {
+     "ign": "MegaHD",
+     "rol": "Soporte",
+     "pais": "URY",
+     "titular": true
+    },
+    {
+     "ign": "RexHD",
+     "rol": "Soporte",
+     "pais": "URY",
+     "titular": false
+    },
+    {
+     "ign": "SniperZero",
+     "rol": "Francotirador",
+     "pais": "CHL",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "sur-12",
+   "nombre": "Malbec Squad",
+   "region": "sur",
+   "pais": "ARG",
+   "logo": null,
+   "estado": "espera",
+   "orden": 2,
+   "jugadores": [
+    {
+     "ign": "ShadowTv",
+     "rol": "Rusher",
+     "pais": "ARG",
+     "titular": true
+    },
+    {
+     "ign": "SniperX",
+     "rol": "IGL",
+     "pais": "ARG",
+     "titular": true
+    },
+    {
+     "ign": "NitroHD",
+     "rol": "Soporte",
+     "pais": "ARG",
+     "titular": true
+    },
+    {
+     "ign": "ZenKing",
+     "rol": "Francotirador",
+     "pais": "ARG",
+     "titular": true
+    },
+    {
+     "ign": "TitoX",
+     "rol": "Soporte",
+     "pais": "ARG",
+     "titular": false
+    },
+    {
+     "ign": "TurboOk",
+     "rol": "IGL",
+     "pais": "ARG",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "br-01",
+   "nombre": "Onça Pintada",
+   "region": "br",
+   "pais": "BRA",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "RayoFF",
+     "rol": "Francotirador",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "TitanTv",
+     "rol": "IGL",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "Flash77",
+     "rol": "Soporte",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "BlazeTv",
+     "rol": "Rusher",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "Tito01",
+     "rol": "IGL",
+     "pais": "BRA",
+     "titular": false
+    },
+    {
+     "ign": "GhostOk",
+     "rol": "IGL",
+     "pais": "BRA",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "br-02",
+   "nombre": "Tropa Verde",
+   "region": "br",
+   "pais": "BRA",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "KiraZero",
+     "rol": "Soporte",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "Nova01",
+     "rol": "Granadero",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "Blaze01",
+     "rol": "Francotirador",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "RexX",
+     "rol": "IGL",
+     "pais": "BRA",
+     "titular": true
+    }
+   ]
+  },
+  {
+   "id": "br-03",
+   "nombre": "Carioca Pro",
+   "region": "br",
+   "pais": "BRA",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "FrostOk",
+     "rol": "Granadero",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "ViperMX",
+     "rol": "Soporte",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "MegaX",
+     "rol": "Francotirador",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "MegaPro",
+     "rol": "Rusher",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "FrostPro",
+     "rol": "Rusher",
+     "pais": "BRA",
+     "titular": false
+    },
+    {
+     "ign": "RexTv",
+     "rol": "Francotirador",
+     "pais": "BRA",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "br-04",
+   "nombre": "Samba Squad",
+   "region": "br",
+   "pais": "BRA",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "ViperTv",
+     "rol": "Rusher",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "KiraMX",
+     "rol": "Granadero",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "MegaJr",
+     "rol": "Francotirador",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "Flash01",
+     "rol": "Soporte",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "NovaX",
+     "rol": "Granadero",
+     "pais": "BRA",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "br-05",
+   "nombre": "Amazônia",
+   "region": "br",
+   "pais": "BRA",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "GhostX",
+     "rol": "Soporte",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "NitroKing",
+     "rol": "IGL",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "SniperMX",
+     "rol": "Granadero",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "TurboHD",
+     "rol": "Rusher",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "PixelZero",
+     "rol": "Francotirador",
+     "pais": "BRA",
+     "titular": false
+    },
+    {
+     "ign": "Dante77",
+     "rol": "Rusher",
+     "pais": "BRA",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "br-06",
+   "nombre": "Sertão FC",
+   "region": "br",
+   "pais": "BRA",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "Lobo01",
+     "rol": "IGL",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "DanteHD",
+     "rol": "Francotirador",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "Mega77",
+     "rol": "Soporte",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "TitoZero",
+     "rol": "Granadero",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "ZenX",
+     "rol": "Granadero",
+     "pais": "BRA",
+     "titular": false
+    },
+    {
+     "ign": "DantePro",
+     "rol": "Soporte",
+     "pais": "BRA",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "br-07",
+   "nombre": "Pampa BR",
+   "region": "br",
+   "pais": "BRA",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "FrostX",
+     "rol": "Francotirador",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "FlashKing",
+     "rol": "Granadero",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "DanteTv",
+     "rol": "Rusher",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "Cobra01",
+     "rol": "IGL",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "LoboKing",
+     "rol": "Granadero",
+     "pais": "BRA",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "br-08",
+   "nombre": "Tupã Gaming",
+   "region": "br",
+   "pais": "BRA",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "DanteX",
+     "rol": "Rusher",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "ShadowFF",
+     "rol": "IGL",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "ViperHD",
+     "rol": "Soporte",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "TurboZero",
+     "rol": "Francotirador",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "ToxicFF",
+     "rol": "Granadero",
+     "pais": "BRA",
+     "titular": false
+    },
+    {
+     "ign": "BlazeHD",
+     "rol": "Granadero",
+     "pais": "BRA",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "br-09",
+   "nombre": "Cerrado Pro",
+   "region": "br",
+   "pais": "BRA",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "RayoX",
+     "rol": "IGL",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "MegaTv",
+     "rol": "Soporte",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "SniperJr",
+     "rol": "Francotirador",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "NitroZero",
+     "rol": "Granadero",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "RayoKing",
+     "rol": "Soporte",
+     "pais": "BRA",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "br-10",
+   "nombre": "Pantanal",
+   "region": "br",
+   "pais": "BRA",
+   "logo": null,
+   "estado": "confirmado",
+   "orden": null,
+   "jugadores": [
+    {
+     "ign": "TurboFF",
+     "rol": "IGL",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "NinjaX",
+     "rol": "Rusher",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "BlazeKing",
+     "rol": "Soporte",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "LoboX",
+     "rol": "Granadero",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "NovaHD",
+     "rol": "Rusher",
+     "pais": "BRA",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "br-11",
+   "nombre": "Tucano FC",
+   "region": "br",
+   "pais": "BRA",
+   "logo": null,
+   "estado": "espera",
+   "orden": 1,
+   "jugadores": [
+    {
+     "ign": "ToxicX",
+     "rol": "IGL",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "Ghost77",
+     "rol": "Granadero",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "ZenPro",
+     "rol": "Francotirador",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "TitanZero",
+     "rol": "Rusher",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "MegaFF",
+     "rol": "IGL",
+     "pais": "BRA",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "br-12",
+   "nombre": "Capoeira",
+   "region": "br",
+   "pais": "BRA",
+   "logo": null,
+   "estado": "espera",
+   "orden": 2,
+   "jugadores": [
+    {
+     "ign": "CobraX",
+     "rol": "Soporte",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "GhostPro",
+     "rol": "Francotirador",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "FrostMX",
+     "rol": "Rusher",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "NovaTv",
+     "rol": "Granadero",
+     "pais": "BRA",
+     "titular": true
+    },
+    {
+     "ign": "TitoOk",
+     "rol": "IGL",
+     "pais": "BRA",
+     "titular": false
+    },
+    {
+     "ign": "DanteZero",
+     "rol": "IGL",
+     "pais": "BRA",
+     "titular": false
+    }
+   ]
+  }
+ ]
+}

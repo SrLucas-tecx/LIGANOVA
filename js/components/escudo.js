@@ -14,10 +14,11 @@ function colorDe(nombre) {
 }
 
 // Logo del equipo. Si todavía no subió uno, se muestra un escudo con sus iniciales.
-export function escudo(equipo, { tamano = "size-7" } = {}) {
+export function escudo(equipo, { tamano = "size-7", texto = "text-[0.65rem]" } = {}) {
+  const nombre = equipo.equipo ?? equipo.nombre;
   if (equipo.logo) {
     return `<img src="${esc(equipo.logo)}" alt="" class="${tamano} shrink-0 rounded-md object-cover" loading="lazy" />`;
   }
-  return `<span class="${tamano} inline-flex shrink-0 items-center justify-center rounded-md text-[0.65rem] font-bold text-white"
-    style="background:${colorDe(equipo.equipo)}" aria-hidden="true">${esc(iniciales(equipo.equipo))}</span>`;
+  return `<span class="${tamano} ${texto} inline-flex shrink-0 items-center justify-center rounded-md font-bold text-white"
+    style="background:${colorDe(nombre)}" aria-hidden="true">${esc(iniciales(nombre))}</span>`;
 }
