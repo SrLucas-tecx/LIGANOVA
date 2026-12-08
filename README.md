@@ -29,6 +29,7 @@ Si cambias clases de Tailwind, corre `npm run build` y sube también el nuevo `c
 - `data/torneo.json`: datos de ejemplo (regiones, reglas, puntaje, reglamento, tablas).
 - `js/pages/`: una página por sección. `js/components/`: piezas reutilizables.
 - `js/utils/validaciones.js`: reglas del registro de equipos.
+- `js/utils/puntaje.js` y `js/utils/estadisticas.js`: cálculo de puntos, desempates y estadísticas de jugadores. Se prueban con `npm test`.
 
 ## Iconos y fuentes
 
@@ -41,8 +42,8 @@ Los iconos son Lucide y las fuentes son de Google Fonts, ambos cargados por inte
 3. Inscripciones con formulario y validaciones. Hecho.
 4. Equipos por región. Hecho.
 5. Calendario con selector de zona horaria. Hecho.
-6. Tablas por región con cálculo de puntaje.
-8. Jugadores (estadísticas individuales).
-9. Paneles de capitán y staff (maqueta).
+6. Tablas por región con cálculo de puntaje. Hecho.
+7. Jugadores (estadísticas individuales). Hecho.
+8. Paneles de capitán y staff (maqueta).
 
 Después del visto bueno de la organización empieza el backend.

@@ -5,7 +5,7 @@ const cabecera = (corto, largo, ayuda) =>
   `<abbr title="${esc(ayuda)}" class="no-underline"><span class="sm:hidden">${corto}</span><span class="hidden sm:inline">${largo}</span></abbr>`;
 
 // Tabla reutilizable. Columnas: posición, logo y equipo, Booyahs, puntos por posición, kills y total.
-export function tablaPosiciones({ titulo, nota, filas, destacados = 3 }) {
+export function tablaPosiciones({ titulo, nota, filas, destacados = 3, clicable = false }) {
   const cuerpo = filas
     .map((f, i) => {
       const pos = i + 1;
@@ -16,7 +16,11 @@ export function tablaPosiciones({ titulo, nota, filas, destacados = 3 }) {
           <span class="flex items-center gap-2">
             ${escudo(f)}
             <span class="min-w-0">
-              <span class="block font-semibold leading-tight">${esc(f.equipo)}</span>
+              ${
+                clicable
+                  ? `<button type="button" data-equipo="${esc(f.id)}" class="block text-left font-semibold leading-tight underline-offset-4 hover:underline">${esc(f.equipo)}</button>`
+                  : `<span class="block font-semibold leading-tight">${esc(f.equipo)}</span>`
+              }
               <span class="block text-xs text-tinta-suave">${esc(f.pais)}</span>
             </span>
           </span>

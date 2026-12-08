@@ -45,13 +45,33 @@ Cada cambio indica a qué sprint pertenece. Los datos de ejemplo siguen en `data
 - Horarios de ejemplo en `data/calendario.json`: 3 jornadas por región, 5 salas por jornada, 35 minutos entre salas. Falta recibir los horarios oficiales.
 - Para agregar otra zona horaria basta con sumarla a la lista `zonas` de ese archivo.
 
-## Sprint 7: Bracket (retirado)
-- El torneo es por tabla de puntos, así que no hace falta bracket. Se quitó la página y el enlace.
+## Sprint 6: Tablas (nuevo)
+- Página Tablas con clasificación por región (EEUU, NORTE, SUR y BR), calculada automáticamente a partir de los resultados de cada sala.
+- Columnas: posición, logo y nombre, Booyahs, puntos por posición, kills y total. Los tres primeros van marcados.
+- Vista "Por sala": resultados de cada sala con puntos por lugar, kills y puntos de la sala, más el MVP (jugador con más kills; si hay empate se muestran todos).
+- Desglose por equipo: al tocar su nombre se abre una ventana con su lugar, kills y puntos en cada sala. La suma coincide con el total.
+- Cálculo en `js/utils/puntaje.js` (funciones puras). Los puntos 12, 10, 8, 5 y 1 y el valor del kill se leen de `data/torneo.json`, no están fijos en el código.
+- Desempate: gana el equipo que se llevó el Booyah de la última sala (por confirmar). Si aún hay empate, el orden usa más Booyahs, más kills, mejor lugar en la última sala y el nombre. Esos últimos criterios son de respaldo, para que el orden sea siempre el mismo.
+- Pruebas automáticas en `tests/puntaje.test.js`: se corren con `npm test`.
+- La tabla de la portada ahora sale del mismo cálculo que la página Tablas, y se quitó `tablasDemo` de `torneo.json`.
+- Resultados de ejemplo en `data/resultados.json`: 5 salas por región, con kills por jugador (necesarios para el MVP y para las estadísticas del sprint 8).
+- `package.json` ahora declara `"type": "module"` para que las pruebas puedan importar los módulos.
 
-## Sprint 8: Jugadores (nuevo)
-- Página provisional para las estadísticas individuales.
+## Bracket (retirado)
+- El torneo se decide por tabla de puntos, así que no hace falta bracket. Se quitó la página y el enlace. Por eso la numeración sigue sin hueco: Jugadores es el sprint 7 y Paneles el sprint 8.
+
+## Sprint 7: Jugadores (nuevo)
+- Página Jugadores con las estadísticas individuales por región: kills totales, partidas jugadas, promedio por partida, MVP de sala, equipo y región.
+- Tabla ordenable por kills, promedio, MVP o partidas jugadas, con buscador por nick o equipo (no distingue mayúsculas ni tildes).
+- Perfil individual: al tocar el nick se abre una ventana con sus cuatro cifras clave, su puesto en kills de la región, su mejor sala y los kills de cada sala en barras. La sala donde fue MVP va marcada.
+- Los suplentes que todavía no jugaron aparecen al final, con ceros y promedio "-".
+- Cálculo en `js/utils/estadisticas.js` (funciones puras), con 5 pruebas nuevas en `tests/estadisticas.test.js`. Se corren con `npm test`.
+- Si hay empate de MVP en una sala, cada jugador empatado suma uno.
+- Privacidad: solo se muestran nick, rol y país. El nombre completo, el UID y la fecha de nacimiento nunca salen en páginas públicas.
+- Usa los mismos datos de ejemplo que Equipos y Tablas (`equipos.json` y `resultados.json`).
 
 ## Decisiones pendientes
 - Verificación con CURP: por ahora se pide la fecha de nacimiento. Falta decidir cómo se verifica la identidad en cada país.
 - Desempate por "Booyah final": falta confirmarlo con la organización.
-- Cómo se reparten 30 equipos en salas de 12 y cuántas fases hay.
+- Cómo se reparten 30 equipos en salas de 12 y cuántas fases hay. En la demo, los 10 equipos confirmados juegan todos en cada sala.
+- Qué pasa si hay empate en el MVP de una sala (hoy se muestran todos los empatados).

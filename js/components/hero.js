@@ -1,5 +1,7 @@
 import { esc } from "../utils/html.js";
 import { tablaPosiciones } from "./tabla-posiciones.js";
+import { cargarDatosClasificacion } from "../api.js";
+import { clasificacionDeRegion } from "../utils/clasificacion.js";
 
 export function renderHero(torneo) {
   const i = torneo.inscripciones;
@@ -30,19 +32,43 @@ export function renderHero(torneo) {
 
     <div>
       <div class="mb-4 flex flex-wrap items-center gap-2" role="group" aria-label="Elegir región">${botones}</div>
-      <div id="tabla-hero">${tablaPosiciones(torneo.tablasDemo[torneo.regionInicial])}</div>
+      <div id="tabla-hero" class="min-h-[28rem]" aria-live="polite"><p class="text-tinta-suave">Cargando tabla...</p></div>
+      <a href="#tablas" class="mt-6 inline-flex items-center gap-1.5 font-semibold underline underline-offset-4">Ver la tabla completa <i data-lucide="arrow-up-right" class="size-4"></i></a>
     </div>
   </section>`;
 }
 
-// Cambia la tabla de la portada al elegir otra región.
-export function montarHero(main, torneo) {
+// La tabla de la portada se calcula con los resultados, igual que la página Tablas.
+// Al elegir otra región se vuelve a pintar.
+export async function montarHero(main, torneo) {
   const contenedor = main.querySelector("#tabla-hero");
   const botones = main.querySelectorAll("[data-region]");
+
+  let datos;
+  try {
+    datos = await cargarDatosClasificacion();
+  } catch (error) {
+    console.error(error);
+    if (contenedor.isConnected) contenedor.innerHTML = `<p class="font-medium">No pudimos cargar la tabla. Recarga la página en un momento.</p>`;
+    return;
+  }
+  if (!contenedor.isConnected) return; // la persona ya cambió de sección
+
+  function pintar(regionId) {
+    const region = torneo.regiones.find((r) => r.id === regionId);
+    const { filas } = clasificacionDeRegion({ torneo, ...datos, regionId });
+    contenedor.innerHTML = tablaPosiciones({
+      titulo: `${region.nombre}, clasificación`,
+      nota: "Datos de ejemplo",
+      filas: filas.slice(0, 8),
+    });
+  }
+
   botones.forEach((boton) =>
     boton.addEventListener("click", () => {
       botones.forEach((b) => b.setAttribute("aria-pressed", String(b === boton)));
-      contenedor.innerHTML = tablaPosiciones(torneo.tablasDemo[boton.dataset.region]);
+      pintar(boton.dataset.region);
     })
   );
+  pintar(torneo.regionInicial);
 }

@@ -1,0 +1,4521 @@
+{
+ "nota": "Resultados de ejemplo.",
+ "regiones": {
+  "eeuu": {
+   "salas": [
+    {
+     "numero": 1,
+     "resultados": [
+      {
+       "equipo": "eeuu-01",
+       "posicion": 10,
+       "jugadores": [
+        {
+         "ign": "RexKing",
+         "kills": 2
+        },
+        {
+         "ign": "FlashOk",
+         "kills": 1
+        },
+        {
+         "ign": "NovaFF",
+         "kills": 2
+        },
+        {
+         "ign": "Shadow01",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-02",
+       "posicion": 8,
+       "jugadores": [
+        {
+         "ign": "KiraOk",
+         "kills": 0
+        },
+        {
+         "ign": "NitroX",
+         "kills": 0
+        },
+        {
+         "ign": "KiraTv",
+         "kills": 1
+        },
+        {
+         "ign": "ViperZero",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-03",
+       "posicion": 2,
+       "jugadores": [
+        {
+         "ign": "RayoMX",
+         "kills": 5
+        },
+        {
+         "ign": "NovaMX",
+         "kills": 4
+        },
+        {
+         "ign": "Viper01",
+         "kills": 2
+        },
+        {
+         "ign": "RayoZero",
+         "kills": 4
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-04",
+       "posicion": 5,
+       "jugadores": [
+        {
+         "ign": "ToxicZero",
+         "kills": 2
+        },
+        {
+         "ign": "Mega01",
+         "kills": 1
+        },
+        {
+         "ign": "Cobra77",
+         "kills": 3
+        },
+        {
+         "ign": "DanteKing",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-05",
+       "posicion": 1,
+       "jugadores": [
+        {
+         "ign": "ViperFF",
+         "kills": 2
+        },
+        {
+         "ign": "ViperOk",
+         "kills": 3
+        },
+        {
+         "ign": "FrostFF",
+         "kills": 4
+        },
+        {
+         "ign": "PixelJr",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-06",
+       "posicion": 4,
+       "jugadores": [
+        {
+         "ign": "TitoJr",
+         "kills": 0
+        },
+        {
+         "ign": "FlashJr",
+         "kills": 2
+        },
+        {
+         "ign": "NinjaJr",
+         "kills": 3
+        },
+        {
+         "ign": "TitanHD",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-07",
+       "posicion": 9,
+       "jugadores": [
+        {
+         "ign": "NitroJr",
+         "kills": 2
+        },
+        {
+         "ign": "AlphaKing",
+         "kills": 1
+        },
+        {
+         "ign": "PixelHD",
+         "kills": 0
+        },
+        {
+         "ign": "CobraPro",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-08",
+       "posicion": 6,
+       "jugadores": [
+        {
+         "ign": "CobraOk",
+         "kills": 3
+        },
+        {
+         "ign": "Rex77",
+         "kills": 2
+        },
+        {
+         "ign": "CobraFF",
+         "kills": 2
+        },
+        {
+         "ign": "Pixel01",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-09",
+       "posicion": 3,
+       "jugadores": [
+        {
+         "ign": "GhostMX",
+         "kills": 2
+        },
+        {
+         "ign": "Dante01",
+         "kills": 1
+        },
+        {
+         "ign": "Toxic77",
+         "kills": 4
+        },
+        {
+         "ign": "Zen01",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-10",
+       "posicion": 7,
+       "jugadores": [
+        {
+         "ign": "LoboPro",
+         "kills": 0
+        },
+        {
+         "ign": "Alpha77",
+         "kills": 1
+        },
+        {
+         "ign": "ZenZero",
+         "kills": 3
+        },
+        {
+         "ign": "MegaMX",
+         "kills": 2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": 2,
+     "resultados": [
+      {
+       "equipo": "eeuu-01",
+       "posicion": 2,
+       "jugadores": [
+        {
+         "ign": "RexKing",
+         "kills": 3
+        },
+        {
+         "ign": "FlashOk",
+         "kills": 2
+        },
+        {
+         "ign": "NovaFF",
+         "kills": 3
+        },
+        {
+         "ign": "Shadow01",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-02",
+       "posicion": 9,
+       "jugadores": [
+        {
+         "ign": "KiraOk",
+         "kills": 2
+        },
+        {
+         "ign": "NitroX",
+         "kills": 0
+        },
+        {
+         "ign": "KiraTv",
+         "kills": 1
+        },
+        {
+         "ign": "ViperZero",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-03",
+       "posicion": 4,
+       "jugadores": [
+        {
+         "ign": "RayoMX",
+         "kills": 2
+        },
+        {
+         "ign": "NovaMX",
+         "kills": 2
+        },
+        {
+         "ign": "Viper01",
+         "kills": 0
+        },
+        {
+         "ign": "RayoZero",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-04",
+       "posicion": 6,
+       "jugadores": [
+        {
+         "ign": "ToxicZero",
+         "kills": 2
+        },
+        {
+         "ign": "Mega01",
+         "kills": 2
+        },
+        {
+         "ign": "Cobra77",
+         "kills": 3
+        },
+        {
+         "ign": "DanteKing",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-05",
+       "posicion": 5,
+       "jugadores": [
+        {
+         "ign": "ViperFF",
+         "kills": 3
+        },
+        {
+         "ign": "ViperOk",
+         "kills": 1
+        },
+        {
+         "ign": "FrostFF",
+         "kills": 3
+        },
+        {
+         "ign": "PixelJr",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-06",
+       "posicion": 7,
+       "jugadores": [
+        {
+         "ign": "TitoJr",
+         "kills": 0
+        },
+        {
+         "ign": "FlashJr",
+         "kills": 2
+        },
+        {
+         "ign": "NinjaJr",
+         "kills": 1
+        },
+        {
+         "ign": "TitanHD",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-07",
+       "posicion": 10,
+       "jugadores": [
+        {
+         "ign": "NitroJr",
+         "kills": 2
+        },
+        {
+         "ign": "AlphaKing",
+         "kills": 0
+        },
+        {
+         "ign": "PixelHD",
+         "kills": 0
+        },
+        {
+         "ign": "CobraPro",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-08",
+       "posicion": 3,
+       "jugadores": [
+        {
+         "ign": "CobraOk",
+         "kills": 1
+        },
+        {
+         "ign": "Rex77",
+         "kills": 2
+        },
+        {
+         "ign": "CobraFF",
+         "kills": 1
+        },
+        {
+         "ign": "Pixel01",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-09",
+       "posicion": 1,
+       "jugadores": [
+        {
+         "ign": "GhostMX",
+         "kills": 2
+        },
+        {
+         "ign": "Dante01",
+         "kills": 3
+        },
+        {
+         "ign": "Toxic77",
+         "kills": 3
+        },
+        {
+         "ign": "Zen01",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-10",
+       "posicion": 8,
+       "jugadores": [
+        {
+         "ign": "LoboPro",
+         "kills": 2
+        },
+        {
+         "ign": "Alpha77",
+         "kills": 2
+        },
+        {
+         "ign": "ZenZero",
+         "kills": 3
+        },
+        {
+         "ign": "MegaMX",
+         "kills": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": 3,
+     "resultados": [
+      {
+       "equipo": "eeuu-01",
+       "posicion": 2,
+       "jugadores": [
+        {
+         "ign": "RexKing",
+         "kills": 4
+        },
+        {
+         "ign": "FlashOk",
+         "kills": 2
+        },
+        {
+         "ign": "NovaFF",
+         "kills": 2
+        },
+        {
+         "ign": "Shadow01",
+         "kills": 4
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-02",
+       "posicion": 8,
+       "jugadores": [
+        {
+         "ign": "KiraOk",
+         "kills": 2
+        },
+        {
+         "ign": "NitroX",
+         "kills": 3
+        },
+        {
+         "ign": "KiraTv",
+         "kills": 0
+        },
+        {
+         "ign": "ViperZero",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-03",
+       "posicion": 5,
+       "jugadores": [
+        {
+         "ign": "RayoMX",
+         "kills": 1
+        },
+        {
+         "ign": "NovaMX",
+         "kills": 0
+        },
+        {
+         "ign": "Viper01",
+         "kills": 1
+        },
+        {
+         "ign": "RayoZero",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-04",
+       "posicion": 9,
+       "jugadores": [
+        {
+         "ign": "ToxicZero",
+         "kills": 1
+        },
+        {
+         "ign": "Mega01",
+         "kills": 2
+        },
+        {
+         "ign": "Cobra77",
+         "kills": 3
+        },
+        {
+         "ign": "DanteKing",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-05",
+       "posicion": 7,
+       "jugadores": [
+        {
+         "ign": "ViperFF",
+         "kills": 4
+        },
+        {
+         "ign": "ViperOk",
+         "kills": 0
+        },
+        {
+         "ign": "FrostFF",
+         "kills": 4
+        },
+        {
+         "ign": "PixelJr",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-06",
+       "posicion": 3,
+       "jugadores": [
+        {
+         "ign": "TitoJr",
+         "kills": 2
+        },
+        {
+         "ign": "FlashJr",
+         "kills": 1
+        },
+        {
+         "ign": "NinjaJr",
+         "kills": 1
+        },
+        {
+         "ign": "TitanHD",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-07",
+       "posicion": 1,
+       "jugadores": [
+        {
+         "ign": "NitroJr",
+         "kills": 1
+        },
+        {
+         "ign": "AlphaKing",
+         "kills": 3
+        },
+        {
+         "ign": "PixelHD",
+         "kills": 3
+        },
+        {
+         "ign": "CobraPro",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-08",
+       "posicion": 4,
+       "jugadores": [
+        {
+         "ign": "CobraOk",
+         "kills": 3
+        },
+        {
+         "ign": "Rex77",
+         "kills": 1
+        },
+        {
+         "ign": "CobraFF",
+         "kills": 3
+        },
+        {
+         "ign": "Pixel01",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-09",
+       "posicion": 10,
+       "jugadores": [
+        {
+         "ign": "GhostMX",
+         "kills": 2
+        },
+        {
+         "ign": "Dante01",
+         "kills": 1
+        },
+        {
+         "ign": "Toxic77",
+         "kills": 1
+        },
+        {
+         "ign": "Zen01",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-10",
+       "posicion": 6,
+       "jugadores": [
+        {
+         "ign": "LoboPro",
+         "kills": 0
+        },
+        {
+         "ign": "Alpha77",
+         "kills": 2
+        },
+        {
+         "ign": "ZenZero",
+         "kills": 1
+        },
+        {
+         "ign": "MegaMX",
+         "kills": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": 4,
+     "resultados": [
+      {
+       "equipo": "eeuu-01",
+       "posicion": 7,
+       "jugadores": [
+        {
+         "ign": "RexKing",
+         "kills": 0
+        },
+        {
+         "ign": "FlashOk",
+         "kills": 1
+        },
+        {
+         "ign": "NovaFF",
+         "kills": 0
+        },
+        {
+         "ign": "Shadow01",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-02",
+       "posicion": 10,
+       "jugadores": [
+        {
+         "ign": "KiraOk",
+         "kills": 0
+        },
+        {
+         "ign": "NitroX",
+         "kills": 0
+        },
+        {
+         "ign": "KiraTv",
+         "kills": 1
+        },
+        {
+         "ign": "ViperZero",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-03",
+       "posicion": 1,
+       "jugadores": [
+        {
+         "ign": "RayoMX",
+         "kills": 2
+        },
+        {
+         "ign": "NovaMX",
+         "kills": 0
+        },
+        {
+         "ign": "Viper01",
+         "kills": 4
+        },
+        {
+         "ign": "RayoZero",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-04",
+       "posicion": 8,
+       "jugadores": [
+        {
+         "ign": "ToxicZero",
+         "kills": 1
+        },
+        {
+         "ign": "Mega01",
+         "kills": 0
+        },
+        {
+         "ign": "Cobra77",
+         "kills": 2
+        },
+        {
+         "ign": "DanteKing",
+         "kills": 4
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-05",
+       "posicion": 6,
+       "jugadores": [
+        {
+         "ign": "ViperFF",
+         "kills": 1
+        },
+        {
+         "ign": "ViperOk",
+         "kills": 2
+        },
+        {
+         "ign": "FrostFF",
+         "kills": 2
+        },
+        {
+         "ign": "PixelJr",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-06",
+       "posicion": 9,
+       "jugadores": [
+        {
+         "ign": "TitoJr",
+         "kills": 3
+        },
+        {
+         "ign": "FlashJr",
+         "kills": 0
+        },
+        {
+         "ign": "NinjaJr",
+         "kills": 2
+        },
+        {
+         "ign": "TitanHD",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-07",
+       "posicion": 3,
+       "jugadores": [
+        {
+         "ign": "NitroJr",
+         "kills": 3
+        },
+        {
+         "ign": "AlphaKing",
+         "kills": 4
+        },
+        {
+         "ign": "PixelHD",
+         "kills": 4
+        },
+        {
+         "ign": "CobraPro",
+         "kills": 4
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-08",
+       "posicion": 4,
+       "jugadores": [
+        {
+         "ign": "CobraOk",
+         "kills": 0
+        },
+        {
+         "ign": "Rex77",
+         "kills": 2
+        },
+        {
+         "ign": "CobraFF",
+         "kills": 1
+        },
+        {
+         "ign": "Pixel01",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-09",
+       "posicion": 2,
+       "jugadores": [
+        {
+         "ign": "GhostMX",
+         "kills": 1
+        },
+        {
+         "ign": "Dante01",
+         "kills": 2
+        },
+        {
+         "ign": "Toxic77",
+         "kills": 2
+        },
+        {
+         "ign": "Zen01",
+         "kills": 4
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-10",
+       "posicion": 5,
+       "jugadores": [
+        {
+         "ign": "LoboPro",
+         "kills": 1
+        },
+        {
+         "ign": "Alpha77",
+         "kills": 2
+        },
+        {
+         "ign": "ZenZero",
+         "kills": 1
+        },
+        {
+         "ign": "MegaMX",
+         "kills": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": 5,
+     "resultados": [
+      {
+       "equipo": "eeuu-01",
+       "posicion": 6,
+       "jugadores": [
+        {
+         "ign": "RexKing",
+         "kills": 1
+        },
+        {
+         "ign": "FlashOk",
+         "kills": 0
+        },
+        {
+         "ign": "NovaFF",
+         "kills": 2
+        },
+        {
+         "ign": "Shadow01",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-02",
+       "posicion": 4,
+       "jugadores": [
+        {
+         "ign": "KiraOk",
+         "kills": 1
+        },
+        {
+         "ign": "NitroX",
+         "kills": 2
+        },
+        {
+         "ign": "KiraTv",
+         "kills": 2
+        },
+        {
+         "ign": "ViperZero",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-03",
+       "posicion": 10,
+       "jugadores": [
+        {
+         "ign": "RayoMX",
+         "kills": 1
+        },
+        {
+         "ign": "NovaMX",
+         "kills": 2
+        },
+        {
+         "ign": "Viper01",
+         "kills": 0
+        },
+        {
+         "ign": "RayoZero",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-04",
+       "posicion": 1,
+       "jugadores": [
+        {
+         "ign": "ToxicZero",
+         "kills": 1
+        },
+        {
+         "ign": "Mega01",
+         "kills": 0
+        },
+        {
+         "ign": "Cobra77",
+         "kills": 3
+        },
+        {
+         "ign": "DanteKing",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-05",
+       "posicion": 2,
+       "jugadores": [
+        {
+         "ign": "ViperFF",
+         "kills": 3
+        },
+        {
+         "ign": "ViperOk",
+         "kills": 2
+        },
+        {
+         "ign": "FrostFF",
+         "kills": 1
+        },
+        {
+         "ign": "PixelJr",
+         "kills": 4
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-06",
+       "posicion": 9,
+       "jugadores": [
+        {
+         "ign": "TitoJr",
+         "kills": 2
+        },
+        {
+         "ign": "FlashJr",
+         "kills": 1
+        },
+        {
+         "ign": "NinjaJr",
+         "kills": 1
+        },
+        {
+         "ign": "TitanHD",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-07",
+       "posicion": 7,
+       "jugadores": [
+        {
+         "ign": "NitroJr",
+         "kills": 4
+        },
+        {
+         "ign": "AlphaKing",
+         "kills": 2
+        },
+        {
+         "ign": "PixelHD",
+         "kills": 2
+        },
+        {
+         "ign": "CobraPro",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-08",
+       "posicion": 8,
+       "jugadores": [
+        {
+         "ign": "CobraOk",
+         "kills": 1
+        },
+        {
+         "ign": "Rex77",
+         "kills": 1
+        },
+        {
+         "ign": "CobraFF",
+         "kills": 1
+        },
+        {
+         "ign": "Pixel01",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-09",
+       "posicion": 5,
+       "jugadores": [
+        {
+         "ign": "GhostMX",
+         "kills": 2
+        },
+        {
+         "ign": "Dante01",
+         "kills": 2
+        },
+        {
+         "ign": "Toxic77",
+         "kills": 1
+        },
+        {
+         "ign": "Zen01",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "eeuu-10",
+       "posicion": 3,
+       "jugadores": [
+        {
+         "ign": "LoboPro",
+         "kills": 3
+        },
+        {
+         "ign": "Alpha77",
+         "kills": 1
+        },
+        {
+         "ign": "ZenZero",
+         "kills": 2
+        },
+        {
+         "ign": "MegaMX",
+         "kills": 2
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "norte": {
+   "salas": [
+    {
+     "numero": 1,
+     "resultados": [
+      {
+       "equipo": "norte-01",
+       "posicion": 7,
+       "jugadores": [
+        {
+         "ign": "TitanX",
+         "kills": 3
+        },
+        {
+         "ign": "LoboJr",
+         "kills": 2
+        },
+        {
+         "ign": "DanteFF",
+         "kills": 4
+        },
+        {
+         "ign": "PixelFF",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "norte-02",
+       "posicion": 6,
+       "jugadores": [
+        {
+         "ign": "ToxicTv",
+         "kills": 0
+        },
+        {
+         "ign": "BlazeJr",
+         "kills": 2
+        },
+        {
+         "ign": "GhostHD",
+         "kills": 2
+        },
+        {
+         "ign": "ToxicHD",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "norte-03",
+       "posicion": 2,
+       "jugadores": [
+        {
+         "ign": "ShadowOk",
+         "kills": 4
+        },
+        {
+         "ign": "AlphaHD",
+         "kills": 3
+        },
+        {
+         "ign": "TitoHD",
+         "kills": 2
+        },
+        {
+         "ign": "FlashPro",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "norte-04",
+       "posicion": 4,
+       "jugadores": [
+        {
+         "ign": "ToxicOk",
+         "kills": 0
+        },
+        {
+         "ign": "Viper77",
+         "kills": 2
+        },
+        {
+         "ign": "GhostJr",
+         "kills": 1
+        },
+        {
+         "ign": "LoboHD",
+         "kills": 4
+        }
+       ]
+      },
+      {
+       "equipo": "norte-05",
+       "posicion": 10,
+       "jugadores": [
+        {
+         "ign": "ShadowKing",
+         "kills": 1
+        },
+        {
+         "ign": "RayoHD",
+         "kills": 0
+        },
+        {
+         "ign": "TitanFF",
+         "kills": 0
+        },
+        {
+         "ign": "Alpha01",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "norte-06",
+       "posicion": 8,
+       "jugadores": [
+        {
+         "ign": "KiraPro",
+         "kills": 3
+        },
+        {
+         "ign": "FrostKing",
+         "kills": 1
+        },
+        {
+         "ign": "ShadowMX",
+         "kills": 1
+        },
+        {
+         "ign": "PixelTv",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "norte-07",
+       "posicion": 3,
+       "jugadores": [
+        {
+         "ign": "Shadow77",
+         "kills": 2
+        },
+        {
+         "ign": "DanteOk",
+         "kills": 1
+        },
+        {
+         "ign": "Kira77",
+         "kills": 0
+        },
+        {
+         "ign": "Titan01",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "norte-08",
+       "posicion": 1,
+       "jugadores": [
+        {
+         "ign": "Tito77",
+         "kills": 3
+        },
+        {
+         "ign": "CobraHD",
+         "kills": 0
+        },
+        {
+         "ign": "FlashTv",
+         "kills": 2
+        },
+        {
+         "ign": "ToxicMX",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "norte-09",
+       "posicion": 9,
+       "jugadores": [
+        {
+         "ign": "RexFF",
+         "kills": 2
+        },
+        {
+         "ign": "Blaze77",
+         "kills": 3
+        },
+        {
+         "ign": "NinjaFF",
+         "kills": 1
+        },
+        {
+         "ign": "NovaJr",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "norte-10",
+       "posicion": 5,
+       "jugadores": [
+        {
+         "ign": "ZenTv",
+         "kills": 2
+        },
+        {
+         "ign": "Zen77",
+         "kills": 0
+        },
+        {
+         "ign": "RayoJr",
+         "kills": 1
+        },
+        {
+         "ign": "TurboTv",
+         "kills": 2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": 2,
+     "resultados": [
+      {
+       "equipo": "norte-01",
+       "posicion": 8,
+       "jugadores": [
+        {
+         "ign": "TitanX",
+         "kills": 3
+        },
+        {
+         "ign": "LoboJr",
+         "kills": 2
+        },
+        {
+         "ign": "DanteFF",
+         "kills": 1
+        },
+        {
+         "ign": "PixelFF",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "norte-02",
+       "posicion": 9,
+       "jugadores": [
+        {
+         "ign": "ToxicTv",
+         "kills": 0
+        },
+        {
+         "ign": "BlazeJr",
+         "kills": 0
+        },
+        {
+         "ign": "GhostHD",
+         "kills": 0
+        },
+        {
+         "ign": "ToxicHD",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "norte-03",
+       "posicion": 6,
+       "jugadores": [
+        {
+         "ign": "ShadowOk",
+         "kills": 0
+        },
+        {
+         "ign": "AlphaHD",
+         "kills": 1
+        },
+        {
+         "ign": "TitoHD",
+         "kills": 3
+        },
+        {
+         "ign": "FlashPro",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "norte-04",
+       "posicion": 4,
+       "jugadores": [
+        {
+         "ign": "ToxicOk",
+         "kills": 5
+        },
+        {
+         "ign": "Viper77",
+         "kills": 1
+        },
+        {
+         "ign": "GhostJr",
+         "kills": 2
+        },
+        {
+         "ign": "LoboHD",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "norte-05",
+       "posicion": 1,
+       "jugadores": [
+        {
+         "ign": "ShadowKing",
+         "kills": 2
+        },
+        {
+         "ign": "RayoHD",
+         "kills": 4
+        },
+        {
+         "ign": "TitanFF",
+         "kills": 2
+        },
+        {
+         "ign": "Alpha01",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "norte-06",
+       "posicion": 7,
+       "jugadores": [
+        {
+         "ign": "KiraPro",
+         "kills": 2
+        },
+        {
+         "ign": "FrostKing",
+         "kills": 1
+        },
+        {
+         "ign": "ShadowMX",
+         "kills": 3
+        },
+        {
+         "ign": "PixelTv",
+         "kills": 5
+        }
+       ]
+      },
+      {
+       "equipo": "norte-07",
+       "posicion": 10,
+       "jugadores": [
+        {
+         "ign": "Shadow77",
+         "kills": 1
+        },
+        {
+         "ign": "DanteOk",
+         "kills": 3
+        },
+        {
+         "ign": "Kira77",
+         "kills": 0
+        },
+        {
+         "ign": "Titan01",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "norte-08",
+       "posicion": 3,
+       "jugadores": [
+        {
+         "ign": "Tito77",
+         "kills": 3
+        },
+        {
+         "ign": "CobraHD",
+         "kills": 1
+        },
+        {
+         "ign": "FlashTv",
+         "kills": 4
+        },
+        {
+         "ign": "ToxicMX",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "norte-09",
+       "posicion": 2,
+       "jugadores": [
+        {
+         "ign": "RexFF",
+         "kills": 1
+        },
+        {
+         "ign": "Blaze77",
+         "kills": 1
+        },
+        {
+         "ign": "NinjaFF",
+         "kills": 2
+        },
+        {
+         "ign": "NovaJr",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "norte-10",
+       "posicion": 5,
+       "jugadores": [
+        {
+         "ign": "ZenTv",
+         "kills": 3
+        },
+        {
+         "ign": "Zen77",
+         "kills": 3
+        },
+        {
+         "ign": "RayoJr",
+         "kills": 2
+        },
+        {
+         "ign": "TurboTv",
+         "kills": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": 3,
+     "resultados": [
+      {
+       "equipo": "norte-01",
+       "posicion": 9,
+       "jugadores": [
+        {
+         "ign": "TitanX",
+         "kills": 1
+        },
+        {
+         "ign": "LoboJr",
+         "kills": 1
+        },
+        {
+         "ign": "DanteFF",
+         "kills": 4
+        },
+        {
+         "ign": "PixelFF",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "norte-02",
+       "posicion": 10,
+       "jugadores": [
+        {
+         "ign": "ToxicTv",
+         "kills": 2
+        },
+        {
+         "ign": "BlazeJr",
+         "kills": 2
+        },
+        {
+         "ign": "GhostHD",
+         "kills": 0
+        },
+        {
+         "ign": "ToxicHD",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "norte-03",
+       "posicion": 5,
+       "jugadores": [
+        {
+         "ign": "ShadowOk",
+         "kills": 2
+        },
+        {
+         "ign": "AlphaHD",
+         "kills": 2
+        },
+        {
+         "ign": "TitoHD",
+         "kills": 2
+        },
+        {
+         "ign": "FlashPro",
+         "kills": 4
+        }
+       ]
+      },
+      {
+       "equipo": "norte-04",
+       "posicion": 1,
+       "jugadores": [
+        {
+         "ign": "ToxicOk",
+         "kills": 2
+        },
+        {
+         "ign": "Viper77",
+         "kills": 1
+        },
+        {
+         "ign": "GhostJr",
+         "kills": 2
+        },
+        {
+         "ign": "LoboHD",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "norte-05",
+       "posicion": 4,
+       "jugadores": [
+        {
+         "ign": "ShadowKing",
+         "kills": 2
+        },
+        {
+         "ign": "RayoHD",
+         "kills": 1
+        },
+        {
+         "ign": "TitanFF",
+         "kills": 0
+        },
+        {
+         "ign": "Alpha01",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "norte-06",
+       "posicion": 8,
+       "jugadores": [
+        {
+         "ign": "KiraPro",
+         "kills": 1
+        },
+        {
+         "ign": "FrostKing",
+         "kills": 2
+        },
+        {
+         "ign": "ShadowMX",
+         "kills": 1
+        },
+        {
+         "ign": "PixelTv",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "norte-07",
+       "posicion": 2,
+       "jugadores": [
+        {
+         "ign": "Shadow77",
+         "kills": 1
+        },
+        {
+         "ign": "DanteOk",
+         "kills": 2
+        },
+        {
+         "ign": "Kira77",
+         "kills": 2
+        },
+        {
+         "ign": "Titan01",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "norte-08",
+       "posicion": 6,
+       "jugadores": [
+        {
+         "ign": "Tito77",
+         "kills": 2
+        },
+        {
+         "ign": "CobraHD",
+         "kills": 2
+        },
+        {
+         "ign": "FlashTv",
+         "kills": 2
+        },
+        {
+         "ign": "ToxicMX",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "norte-09",
+       "posicion": 7,
+       "jugadores": [
+        {
+         "ign": "RexFF",
+         "kills": 0
+        },
+        {
+         "ign": "Blaze77",
+         "kills": 1
+        },
+        {
+         "ign": "NinjaFF",
+         "kills": 1
+        },
+        {
+         "ign": "NovaJr",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "norte-10",
+       "posicion": 3,
+       "jugadores": [
+        {
+         "ign": "ZenTv",
+         "kills": 3
+        },
+        {
+         "ign": "Zen77",
+         "kills": 3
+        },
+        {
+         "ign": "RayoJr",
+         "kills": 2
+        },
+        {
+         "ign": "TurboTv",
+         "kills": 2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": 4,
+     "resultados": [
+      {
+       "equipo": "norte-01",
+       "posicion": 4,
+       "jugadores": [
+        {
+         "ign": "TitanX",
+         "kills": 1
+        },
+        {
+         "ign": "LoboJr",
+         "kills": 2
+        },
+        {
+         "ign": "DanteFF",
+         "kills": 3
+        },
+        {
+         "ign": "PixelFF",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "norte-02",
+       "posicion": 1,
+       "jugadores": [
+        {
+         "ign": "ToxicTv",
+         "kills": 3
+        },
+        {
+         "ign": "BlazeJr",
+         "kills": 2
+        },
+        {
+         "ign": "GhostHD",
+         "kills": 3
+        },
+        {
+         "ign": "ToxicHD",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "norte-03",
+       "posicion": 10,
+       "jugadores": [
+        {
+         "ign": "ShadowOk",
+         "kills": 1
+        },
+        {
+         "ign": "AlphaHD",
+         "kills": 0
+        },
+        {
+         "ign": "TitoHD",
+         "kills": 1
+        },
+        {
+         "ign": "FlashPro",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "norte-04",
+       "posicion": 3,
+       "jugadores": [
+        {
+         "ign": "ToxicOk",
+         "kills": 2
+        },
+        {
+         "ign": "Viper77",
+         "kills": 0
+        },
+        {
+         "ign": "GhostJr",
+         "kills": 3
+        },
+        {
+         "ign": "LoboHD",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "norte-05",
+       "posicion": 8,
+       "jugadores": [
+        {
+         "ign": "ShadowKing",
+         "kills": 1
+        },
+        {
+         "ign": "RayoHD",
+         "kills": 2
+        },
+        {
+         "ign": "TitanFF",
+         "kills": 2
+        },
+        {
+         "ign": "Alpha01",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "norte-06",
+       "posicion": 2,
+       "jugadores": [
+        {
+         "ign": "KiraPro",
+         "kills": 1
+        },
+        {
+         "ign": "FrostKing",
+         "kills": 2
+        },
+        {
+         "ign": "ShadowMX",
+         "kills": 2
+        },
+        {
+         "ign": "PixelTv",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "norte-07",
+       "posicion": 6,
+       "jugadores": [
+        {
+         "ign": "Shadow77",
+         "kills": 1
+        },
+        {
+         "ign": "DanteOk",
+         "kills": 1
+        },
+        {
+         "ign": "Kira77",
+         "kills": 2
+        },
+        {
+         "ign": "Titan01",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "norte-08",
+       "posicion": 5,
+       "jugadores": [
+        {
+         "ign": "Tito77",
+         "kills": 1
+        },
+        {
+         "ign": "CobraHD",
+         "kills": 2
+        },
+        {
+         "ign": "FlashTv",
+         "kills": 0
+        },
+        {
+         "ign": "ToxicMX",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "norte-09",
+       "posicion": 7,
+       "jugadores": [
+        {
+         "ign": "RexFF",
+         "kills": 2
+        },
+        {
+         "ign": "Blaze77",
+         "kills": 1
+        },
+        {
+         "ign": "NinjaFF",
+         "kills": 4
+        },
+        {
+         "ign": "NovaJr",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "norte-10",
+       "posicion": 9,
+       "jugadores": [
+        {
+         "ign": "ZenTv",
+         "kills": 1
+        },
+        {
+         "ign": "Zen77",
+         "kills": 2
+        },
+        {
+         "ign": "RayoJr",
+         "kills": 4
+        },
+        {
+         "ign": "TurboTv",
+         "kills": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": 5,
+     "resultados": [
+      {
+       "equipo": "norte-01",
+       "posicion": 7,
+       "jugadores": [
+        {
+         "ign": "TitanX",
+         "kills": 0
+        },
+        {
+         "ign": "LoboJr",
+         "kills": 0
+        },
+        {
+         "ign": "DanteFF",
+         "kills": 2
+        },
+        {
+         "ign": "PixelFF",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "norte-02",
+       "posicion": 6,
+       "jugadores": [
+        {
+         "ign": "ToxicTv",
+         "kills": 2
+        },
+        {
+         "ign": "BlazeJr",
+         "kills": 0
+        },
+        {
+         "ign": "GhostHD",
+         "kills": 2
+        },
+        {
+         "ign": "ToxicHD",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "norte-03",
+       "posicion": 10,
+       "jugadores": [
+        {
+         "ign": "ShadowOk",
+         "kills": 1
+        },
+        {
+         "ign": "AlphaHD",
+         "kills": 0
+        },
+        {
+         "ign": "TitoHD",
+         "kills": 3
+        },
+        {
+         "ign": "FlashPro",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "norte-04",
+       "posicion": 5,
+       "jugadores": [
+        {
+         "ign": "ToxicOk",
+         "kills": 1
+        },
+        {
+         "ign": "Viper77",
+         "kills": 2
+        },
+        {
+         "ign": "GhostJr",
+         "kills": 2
+        },
+        {
+         "ign": "LoboHD",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "norte-05",
+       "posicion": 1,
+       "jugadores": [
+        {
+         "ign": "ShadowKing",
+         "kills": 4
+        },
+        {
+         "ign": "RayoHD",
+         "kills": 0
+        },
+        {
+         "ign": "TitanFF",
+         "kills": 3
+        },
+        {
+         "ign": "Alpha01",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "norte-06",
+       "posicion": 4,
+       "jugadores": [
+        {
+         "ign": "KiraPro",
+         "kills": 0
+        },
+        {
+         "ign": "FrostKing",
+         "kills": 1
+        },
+        {
+         "ign": "ShadowMX",
+         "kills": 2
+        },
+        {
+         "ign": "PixelTv",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "norte-07",
+       "posicion": 9,
+       "jugadores": [
+        {
+         "ign": "Shadow77",
+         "kills": 1
+        },
+        {
+         "ign": "DanteOk",
+         "kills": 2
+        },
+        {
+         "ign": "Kira77",
+         "kills": 4
+        },
+        {
+         "ign": "Titan01",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "norte-08",
+       "posicion": 3,
+       "jugadores": [
+        {
+         "ign": "Tito77",
+         "kills": 1
+        },
+        {
+         "ign": "CobraHD",
+         "kills": 1
+        },
+        {
+         "ign": "FlashTv",
+         "kills": 2
+        },
+        {
+         "ign": "ToxicMX",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "norte-09",
+       "posicion": 8,
+       "jugadores": [
+        {
+         "ign": "RexFF",
+         "kills": 3
+        },
+        {
+         "ign": "Blaze77",
+         "kills": 0
+        },
+        {
+         "ign": "NinjaFF",
+         "kills": 3
+        },
+        {
+         "ign": "NovaJr",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "norte-10",
+       "posicion": 2,
+       "jugadores": [
+        {
+         "ign": "ZenTv",
+         "kills": 3
+        },
+        {
+         "ign": "Zen77",
+         "kills": 2
+        },
+        {
+         "ign": "RayoJr",
+         "kills": 1
+        },
+        {
+         "ign": "TurboTv",
+         "kills": 3
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "sur": {
+   "salas": [
+    {
+     "numero": 1,
+     "resultados": [
+      {
+       "equipo": "sur-01",
+       "posicion": 1,
+       "jugadores": [
+        {
+         "ign": "Frost77",
+         "kills": 1
+        },
+        {
+         "ign": "AlphaJr",
+         "kills": 0
+        },
+        {
+         "ign": "ZenHD",
+         "kills": 3
+        },
+        {
+         "ign": "FrostHD",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "sur-02",
+       "posicion": 2,
+       "jugadores": [
+        {
+         "ign": "Nitro01",
+         "kills": 2
+        },
+        {
+         "ign": "FlashMX",
+         "kills": 1
+        },
+        {
+         "ign": "Turbo77",
+         "kills": 0
+        },
+        {
+         "ign": "DanteJr",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "sur-03",
+       "posicion": 4,
+       "jugadores": [
+        {
+         "ign": "BlazeOk",
+         "kills": 1
+        },
+        {
+         "ign": "Lobo77",
+         "kills": 2
+        },
+        {
+         "ign": "ViperKing",
+         "kills": 1
+        },
+        {
+         "ign": "RexPro",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "sur-04",
+       "posicion": 9,
+       "jugadores": [
+        {
+         "ign": "Ninja77",
+         "kills": 2
+        },
+        {
+         "ign": "TitanMX",
+         "kills": 0
+        },
+        {
+         "ign": "TitoPro",
+         "kills": 2
+        },
+        {
+         "ign": "NovaKing",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "sur-05",
+       "posicion": 6,
+       "jugadores": [
+        {
+         "ign": "NitroOk",
+         "kills": 2
+        },
+        {
+         "ign": "NinjaMX",
+         "kills": 3
+        },
+        {
+         "ign": "TitanPro",
+         "kills": 3
+        },
+        {
+         "ign": "RayoTv",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "sur-06",
+       "posicion": 8,
+       "jugadores": [
+        {
+         "ign": "LoboFF",
+         "kills": 0
+        },
+        {
+         "ign": "NitroFF",
+         "kills": 2
+        },
+        {
+         "ign": "RayoOk",
+         "kills": 0
+        },
+        {
+         "ign": "Sniper77",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "sur-07",
+       "posicion": 3,
+       "jugadores": [
+        {
+         "ign": "AlphaPro",
+         "kills": 3
+        },
+        {
+         "ign": "NinjaKing",
+         "kills": 4
+        },
+        {
+         "ign": "AlphaFF",
+         "kills": 2
+        },
+        {
+         "ign": "AlphaTv",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "sur-08",
+       "posicion": 5,
+       "jugadores": [
+        {
+         "ign": "FlashHD",
+         "kills": 1
+        },
+        {
+         "ign": "CobraZero",
+         "kills": 2
+        },
+        {
+         "ign": "ShadowHD",
+         "kills": 0
+        },
+        {
+         "ign": "NinjaPro",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "sur-09",
+       "posicion": 10,
+       "jugadores": [
+        {
+         "ign": "CobraMX",
+         "kills": 2
+        },
+        {
+         "ign": "ViperJr",
+         "kills": 0
+        },
+        {
+         "ign": "RexMX",
+         "kills": 0
+        },
+        {
+         "ign": "PixelX",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "sur-10",
+       "posicion": 7,
+       "jugadores": [
+        {
+         "ign": "ViperX",
+         "kills": 4
+        },
+        {
+         "ign": "NinjaTv",
+         "kills": 0
+        },
+        {
+         "ign": "PixelOk",
+         "kills": 3
+        },
+        {
+         "ign": "TurboPro",
+         "kills": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": 2,
+     "resultados": [
+      {
+       "equipo": "sur-01",
+       "posicion": 1,
+       "jugadores": [
+        {
+         "ign": "Frost77",
+         "kills": 2
+        },
+        {
+         "ign": "AlphaJr",
+         "kills": 3
+        },
+        {
+         "ign": "ZenHD",
+         "kills": 2
+        },
+        {
+         "ign": "FrostHD",
+         "kills": 4
+        }
+       ]
+      },
+      {
+       "equipo": "sur-02",
+       "posicion": 8,
+       "jugadores": [
+        {
+         "ign": "Nitro01",
+         "kills": 1
+        },
+        {
+         "ign": "FlashMX",
+         "kills": 1
+        },
+        {
+         "ign": "Turbo77",
+         "kills": 1
+        },
+        {
+         "ign": "DanteJr",
+         "kills": 4
+        }
+       ]
+      },
+      {
+       "equipo": "sur-03",
+       "posicion": 5,
+       "jugadores": [
+        {
+         "ign": "BlazeOk",
+         "kills": 2
+        },
+        {
+         "ign": "Lobo77",
+         "kills": 3
+        },
+        {
+         "ign": "ViperKing",
+         "kills": 2
+        },
+        {
+         "ign": "RexPro",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "sur-04",
+       "posicion": 10,
+       "jugadores": [
+        {
+         "ign": "Ninja77",
+         "kills": 3
+        },
+        {
+         "ign": "TitanMX",
+         "kills": 0
+        },
+        {
+         "ign": "TitoPro",
+         "kills": 3
+        },
+        {
+         "ign": "NovaKing",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "sur-05",
+       "posicion": 3,
+       "jugadores": [
+        {
+         "ign": "NitroOk",
+         "kills": 5
+        },
+        {
+         "ign": "NinjaMX",
+         "kills": 4
+        },
+        {
+         "ign": "TitanPro",
+         "kills": 0
+        },
+        {
+         "ign": "RayoTv",
+         "kills": 4
+        }
+       ]
+      },
+      {
+       "equipo": "sur-06",
+       "posicion": 9,
+       "jugadores": [
+        {
+         "ign": "LoboFF",
+         "kills": 3
+        },
+        {
+         "ign": "NitroFF",
+         "kills": 1
+        },
+        {
+         "ign": "RayoOk",
+         "kills": 0
+        },
+        {
+         "ign": "Sniper77",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "sur-07",
+       "posicion": 7,
+       "jugadores": [
+        {
+         "ign": "AlphaPro",
+         "kills": 0
+        },
+        {
+         "ign": "NinjaKing",
+         "kills": 0
+        },
+        {
+         "ign": "AlphaFF",
+         "kills": 2
+        },
+        {
+         "ign": "AlphaTv",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "sur-08",
+       "posicion": 2,
+       "jugadores": [
+        {
+         "ign": "FlashHD",
+         "kills": 2
+        },
+        {
+         "ign": "CobraZero",
+         "kills": 2
+        },
+        {
+         "ign": "ShadowHD",
+         "kills": 0
+        },
+        {
+         "ign": "NinjaPro",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "sur-09",
+       "posicion": 4,
+       "jugadores": [
+        {
+         "ign": "CobraMX",
+         "kills": 1
+        },
+        {
+         "ign": "ViperJr",
+         "kills": 0
+        },
+        {
+         "ign": "RexMX",
+         "kills": 1
+        },
+        {
+         "ign": "PixelX",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "sur-10",
+       "posicion": 6,
+       "jugadores": [
+        {
+         "ign": "ViperX",
+         "kills": 0
+        },
+        {
+         "ign": "NinjaTv",
+         "kills": 2
+        },
+        {
+         "ign": "PixelOk",
+         "kills": 0
+        },
+        {
+         "ign": "TurboPro",
+         "kills": 2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": 3,
+     "resultados": [
+      {
+       "equipo": "sur-01",
+       "posicion": 10,
+       "jugadores": [
+        {
+         "ign": "Frost77",
+         "kills": 1
+        },
+        {
+         "ign": "AlphaJr",
+         "kills": 3
+        },
+        {
+         "ign": "ZenHD",
+         "kills": 1
+        },
+        {
+         "ign": "FrostHD",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "sur-02",
+       "posicion": 6,
+       "jugadores": [
+        {
+         "ign": "Nitro01",
+         "kills": 1
+        },
+        {
+         "ign": "FlashMX",
+         "kills": 1
+        },
+        {
+         "ign": "Turbo77",
+         "kills": 5
+        },
+        {
+         "ign": "DanteJr",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "sur-03",
+       "posicion": 1,
+       "jugadores": [
+        {
+         "ign": "BlazeOk",
+         "kills": 5
+        },
+        {
+         "ign": "Lobo77",
+         "kills": 2
+        },
+        {
+         "ign": "ViperKing",
+         "kills": 4
+        },
+        {
+         "ign": "RexPro",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "sur-04",
+       "posicion": 5,
+       "jugadores": [
+        {
+         "ign": "Ninja77",
+         "kills": 0
+        },
+        {
+         "ign": "TitanMX",
+         "kills": 1
+        },
+        {
+         "ign": "TitoPro",
+         "kills": 1
+        },
+        {
+         "ign": "NovaKing",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "sur-05",
+       "posicion": 4,
+       "jugadores": [
+        {
+         "ign": "NitroOk",
+         "kills": 1
+        },
+        {
+         "ign": "NinjaMX",
+         "kills": 3
+        },
+        {
+         "ign": "TitanPro",
+         "kills": 3
+        },
+        {
+         "ign": "RayoTv",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "sur-06",
+       "posicion": 7,
+       "jugadores": [
+        {
+         "ign": "LoboFF",
+         "kills": 2
+        },
+        {
+         "ign": "NitroFF",
+         "kills": 2
+        },
+        {
+         "ign": "RayoOk",
+         "kills": 1
+        },
+        {
+         "ign": "Sniper77",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "sur-07",
+       "posicion": 9,
+       "jugadores": [
+        {
+         "ign": "AlphaPro",
+         "kills": 0
+        },
+        {
+         "ign": "NinjaKing",
+         "kills": 2
+        },
+        {
+         "ign": "AlphaFF",
+         "kills": 1
+        },
+        {
+         "ign": "AlphaTv",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "sur-08",
+       "posicion": 8,
+       "jugadores": [
+        {
+         "ign": "FlashHD",
+         "kills": 1
+        },
+        {
+         "ign": "CobraZero",
+         "kills": 0
+        },
+        {
+         "ign": "ShadowHD",
+         "kills": 0
+        },
+        {
+         "ign": "NinjaPro",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "sur-09",
+       "posicion": 2,
+       "jugadores": [
+        {
+         "ign": "CobraMX",
+         "kills": 0
+        },
+        {
+         "ign": "ViperJr",
+         "kills": 3
+        },
+        {
+         "ign": "RexMX",
+         "kills": 3
+        },
+        {
+         "ign": "PixelX",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "sur-10",
+       "posicion": 3,
+       "jugadores": [
+        {
+         "ign": "ViperX",
+         "kills": 5
+        },
+        {
+         "ign": "NinjaTv",
+         "kills": 2
+        },
+        {
+         "ign": "PixelOk",
+         "kills": 2
+        },
+        {
+         "ign": "TurboPro",
+         "kills": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": 4,
+     "resultados": [
+      {
+       "equipo": "sur-01",
+       "posicion": 6,
+       "jugadores": [
+        {
+         "ign": "Frost77",
+         "kills": 2
+        },
+        {
+         "ign": "AlphaJr",
+         "kills": 1
+        },
+        {
+         "ign": "ZenHD",
+         "kills": 0
+        },
+        {
+         "ign": "FrostHD",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "sur-02",
+       "posicion": 1,
+       "jugadores": [
+        {
+         "ign": "Nitro01",
+         "kills": 3
+        },
+        {
+         "ign": "FlashMX",
+         "kills": 1
+        },
+        {
+         "ign": "Turbo77",
+         "kills": 3
+        },
+        {
+         "ign": "DanteJr",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "sur-03",
+       "posicion": 9,
+       "jugadores": [
+        {
+         "ign": "BlazeOk",
+         "kills": 2
+        },
+        {
+         "ign": "Lobo77",
+         "kills": 0
+        },
+        {
+         "ign": "ViperKing",
+         "kills": 1
+        },
+        {
+         "ign": "RexPro",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "sur-04",
+       "posicion": 8,
+       "jugadores": [
+        {
+         "ign": "Ninja77",
+         "kills": 2
+        },
+        {
+         "ign": "TitanMX",
+         "kills": 1
+        },
+        {
+         "ign": "TitoPro",
+         "kills": 0
+        },
+        {
+         "ign": "NovaKing",
+         "kills": 4
+        }
+       ]
+      },
+      {
+       "equipo": "sur-05",
+       "posicion": 2,
+       "jugadores": [
+        {
+         "ign": "NitroOk",
+         "kills": 3
+        },
+        {
+         "ign": "NinjaMX",
+         "kills": 3
+        },
+        {
+         "ign": "TitanPro",
+         "kills": 2
+        },
+        {
+         "ign": "RayoTv",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "sur-06",
+       "posicion": 7,
+       "jugadores": [
+        {
+         "ign": "LoboFF",
+         "kills": 3
+        },
+        {
+         "ign": "NitroFF",
+         "kills": 1
+        },
+        {
+         "ign": "RayoOk",
+         "kills": 0
+        },
+        {
+         "ign": "Sniper77",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "sur-07",
+       "posicion": 10,
+       "jugadores": [
+        {
+         "ign": "AlphaPro",
+         "kills": 0
+        },
+        {
+         "ign": "NinjaKing",
+         "kills": 0
+        },
+        {
+         "ign": "AlphaFF",
+         "kills": 0
+        },
+        {
+         "ign": "AlphaTv",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "sur-08",
+       "posicion": 3,
+       "jugadores": [
+        {
+         "ign": "FlashHD",
+         "kills": 2
+        },
+        {
+         "ign": "CobraZero",
+         "kills": 3
+        },
+        {
+         "ign": "ShadowHD",
+         "kills": 3
+        },
+        {
+         "ign": "NinjaPro",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "sur-09",
+       "posicion": 4,
+       "jugadores": [
+        {
+         "ign": "CobraMX",
+         "kills": 1
+        },
+        {
+         "ign": "ViperJr",
+         "kills": 0
+        },
+        {
+         "ign": "RexMX",
+         "kills": 2
+        },
+        {
+         "ign": "PixelX",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "sur-10",
+       "posicion": 5,
+       "jugadores": [
+        {
+         "ign": "ViperX",
+         "kills": 1
+        },
+        {
+         "ign": "NinjaTv",
+         "kills": 4
+        },
+        {
+         "ign": "PixelOk",
+         "kills": 0
+        },
+        {
+         "ign": "TurboPro",
+         "kills": 2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": 5,
+     "resultados": [
+      {
+       "equipo": "sur-01",
+       "posicion": 4,
+       "jugadores": [
+        {
+         "ign": "Frost77",
+         "kills": 5
+        },
+        {
+         "ign": "AlphaJr",
+         "kills": 1
+        },
+        {
+         "ign": "ZenHD",
+         "kills": 1
+        },
+        {
+         "ign": "FrostHD",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "sur-02",
+       "posicion": 9,
+       "jugadores": [
+        {
+         "ign": "Nitro01",
+         "kills": 0
+        },
+        {
+         "ign": "FlashMX",
+         "kills": 0
+        },
+        {
+         "ign": "Turbo77",
+         "kills": 2
+        },
+        {
+         "ign": "DanteJr",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "sur-03",
+       "posicion": 5,
+       "jugadores": [
+        {
+         "ign": "BlazeOk",
+         "kills": 2
+        },
+        {
+         "ign": "Lobo77",
+         "kills": 1
+        },
+        {
+         "ign": "ViperKing",
+         "kills": 4
+        },
+        {
+         "ign": "RexPro",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "sur-04",
+       "posicion": 1,
+       "jugadores": [
+        {
+         "ign": "Ninja77",
+         "kills": 3
+        },
+        {
+         "ign": "TitanMX",
+         "kills": 1
+        },
+        {
+         "ign": "TitoPro",
+         "kills": 2
+        },
+        {
+         "ign": "NovaKing",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "sur-05",
+       "posicion": 6,
+       "jugadores": [
+        {
+         "ign": "NitroOk",
+         "kills": 3
+        },
+        {
+         "ign": "NinjaMX",
+         "kills": 2
+        },
+        {
+         "ign": "TitanPro",
+         "kills": 1
+        },
+        {
+         "ign": "RayoTv",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "sur-06",
+       "posicion": 8,
+       "jugadores": [
+        {
+         "ign": "LoboFF",
+         "kills": 2
+        },
+        {
+         "ign": "NitroFF",
+         "kills": 1
+        },
+        {
+         "ign": "RayoOk",
+         "kills": 2
+        },
+        {
+         "ign": "Sniper77",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "sur-07",
+       "posicion": 2,
+       "jugadores": [
+        {
+         "ign": "AlphaPro",
+         "kills": 2
+        },
+        {
+         "ign": "NinjaKing",
+         "kills": 4
+        },
+        {
+         "ign": "AlphaFF",
+         "kills": 2
+        },
+        {
+         "ign": "AlphaTv",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "sur-08",
+       "posicion": 3,
+       "jugadores": [
+        {
+         "ign": "FlashHD",
+         "kills": 2
+        },
+        {
+         "ign": "CobraZero",
+         "kills": 1
+        },
+        {
+         "ign": "ShadowHD",
+         "kills": 1
+        },
+        {
+         "ign": "NinjaPro",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "sur-09",
+       "posicion": 7,
+       "jugadores": [
+        {
+         "ign": "CobraMX",
+         "kills": 2
+        },
+        {
+         "ign": "ViperJr",
+         "kills": 3
+        },
+        {
+         "ign": "RexMX",
+         "kills": 2
+        },
+        {
+         "ign": "PixelX",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "sur-10",
+       "posicion": 10,
+       "jugadores": [
+        {
+         "ign": "ViperX",
+         "kills": 1
+        },
+        {
+         "ign": "NinjaTv",
+         "kills": 0
+        },
+        {
+         "ign": "PixelOk",
+         "kills": 2
+        },
+        {
+         "ign": "TurboPro",
+         "kills": 2
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "br": {
+   "salas": [
+    {
+     "numero": 1,
+     "resultados": [
+      {
+       "equipo": "br-01",
+       "posicion": 7,
+       "jugadores": [
+        {
+         "ign": "RayoFF",
+         "kills": 2
+        },
+        {
+         "ign": "TitanTv",
+         "kills": 0
+        },
+        {
+         "ign": "Flash77",
+         "kills": 2
+        },
+        {
+         "ign": "BlazeTv",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "br-02",
+       "posicion": 1,
+       "jugadores": [
+        {
+         "ign": "KiraZero",
+         "kills": 2
+        },
+        {
+         "ign": "Nova01",
+         "kills": 3
+        },
+        {
+         "ign": "Blaze01",
+         "kills": 2
+        },
+        {
+         "ign": "RexX",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "br-03",
+       "posicion": 5,
+       "jugadores": [
+        {
+         "ign": "FrostOk",
+         "kills": 3
+        },
+        {
+         "ign": "ViperMX",
+         "kills": 0
+        },
+        {
+         "ign": "MegaX",
+         "kills": 1
+        },
+        {
+         "ign": "MegaPro",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "br-04",
+       "posicion": 3,
+       "jugadores": [
+        {
+         "ign": "ViperTv",
+         "kills": 1
+        },
+        {
+         "ign": "KiraMX",
+         "kills": 2
+        },
+        {
+         "ign": "MegaJr",
+         "kills": 4
+        },
+        {
+         "ign": "Flash01",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "br-05",
+       "posicion": 4,
+       "jugadores": [
+        {
+         "ign": "GhostX",
+         "kills": 2
+        },
+        {
+         "ign": "NitroKing",
+         "kills": 3
+        },
+        {
+         "ign": "SniperMX",
+         "kills": 2
+        },
+        {
+         "ign": "TurboHD",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "br-06",
+       "posicion": 10,
+       "jugadores": [
+        {
+         "ign": "Lobo01",
+         "kills": 0
+        },
+        {
+         "ign": "DanteHD",
+         "kills": 1
+        },
+        {
+         "ign": "Mega77",
+         "kills": 2
+        },
+        {
+         "ign": "TitoZero",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "br-07",
+       "posicion": 6,
+       "jugadores": [
+        {
+         "ign": "FrostX",
+         "kills": 3
+        },
+        {
+         "ign": "FlashKing",
+         "kills": 2
+        },
+        {
+         "ign": "DanteTv",
+         "kills": 2
+        },
+        {
+         "ign": "Cobra01",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "br-08",
+       "posicion": 9,
+       "jugadores": [
+        {
+         "ign": "DanteX",
+         "kills": 0
+        },
+        {
+         "ign": "ShadowFF",
+         "kills": 0
+        },
+        {
+         "ign": "ViperHD",
+         "kills": 0
+        },
+        {
+         "ign": "TurboZero",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "br-09",
+       "posicion": 2,
+       "jugadores": [
+        {
+         "ign": "RayoX",
+         "kills": 3
+        },
+        {
+         "ign": "MegaTv",
+         "kills": 3
+        },
+        {
+         "ign": "SniperJr",
+         "kills": 4
+        },
+        {
+         "ign": "NitroZero",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "br-10",
+       "posicion": 8,
+       "jugadores": [
+        {
+         "ign": "TurboFF",
+         "kills": 2
+        },
+        {
+         "ign": "NinjaX",
+         "kills": 2
+        },
+        {
+         "ign": "BlazeKing",
+         "kills": 3
+        },
+        {
+         "ign": "LoboX",
+         "kills": 2
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": 2,
+     "resultados": [
+      {
+       "equipo": "br-01",
+       "posicion": 2,
+       "jugadores": [
+        {
+         "ign": "RayoFF",
+         "kills": 2
+        },
+        {
+         "ign": "TitanTv",
+         "kills": 1
+        },
+        {
+         "ign": "Flash77",
+         "kills": 2
+        },
+        {
+         "ign": "BlazeTv",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "br-02",
+       "posicion": 8,
+       "jugadores": [
+        {
+         "ign": "KiraZero",
+         "kills": 1
+        },
+        {
+         "ign": "Nova01",
+         "kills": 2
+        },
+        {
+         "ign": "Blaze01",
+         "kills": 1
+        },
+        {
+         "ign": "RexX",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "br-03",
+       "posicion": 6,
+       "jugadores": [
+        {
+         "ign": "FrostOk",
+         "kills": 2
+        },
+        {
+         "ign": "ViperMX",
+         "kills": 3
+        },
+        {
+         "ign": "MegaX",
+         "kills": 1
+        },
+        {
+         "ign": "MegaPro",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "br-04",
+       "posicion": 5,
+       "jugadores": [
+        {
+         "ign": "ViperTv",
+         "kills": 3
+        },
+        {
+         "ign": "KiraMX",
+         "kills": 0
+        },
+        {
+         "ign": "MegaJr",
+         "kills": 1
+        },
+        {
+         "ign": "Flash01",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "br-05",
+       "posicion": 7,
+       "jugadores": [
+        {
+         "ign": "GhostX",
+         "kills": 0
+        },
+        {
+         "ign": "NitroKing",
+         "kills": 1
+        },
+        {
+         "ign": "SniperMX",
+         "kills": 2
+        },
+        {
+         "ign": "TurboHD",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "br-06",
+       "posicion": 1,
+       "jugadores": [
+        {
+         "ign": "Lobo01",
+         "kills": 0
+        },
+        {
+         "ign": "DanteHD",
+         "kills": 2
+        },
+        {
+         "ign": "Mega77",
+         "kills": 0
+        },
+        {
+         "ign": "TitoZero",
+         "kills": 4
+        }
+       ]
+      },
+      {
+       "equipo": "br-07",
+       "posicion": 10,
+       "jugadores": [
+        {
+         "ign": "FrostX",
+         "kills": 2
+        },
+        {
+         "ign": "FlashKing",
+         "kills": 1
+        },
+        {
+         "ign": "DanteTv",
+         "kills": 1
+        },
+        {
+         "ign": "Cobra01",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "br-08",
+       "posicion": 9,
+       "jugadores": [
+        {
+         "ign": "DanteX",
+         "kills": 1
+        },
+        {
+         "ign": "ShadowFF",
+         "kills": 3
+        },
+        {
+         "ign": "ViperHD",
+         "kills": 0
+        },
+        {
+         "ign": "TurboZero",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "br-09",
+       "posicion": 3,
+       "jugadores": [
+        {
+         "ign": "RayoX",
+         "kills": 1
+        },
+        {
+         "ign": "MegaTv",
+         "kills": 0
+        },
+        {
+         "ign": "SniperJr",
+         "kills": 4
+        },
+        {
+         "ign": "NitroZero",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "br-10",
+       "posicion": 4,
+       "jugadores": [
+        {
+         "ign": "TurboFF",
+         "kills": 1
+        },
+        {
+         "ign": "NinjaX",
+         "kills": 0
+        },
+        {
+         "ign": "BlazeKing",
+         "kills": 0
+        },
+        {
+         "ign": "LoboX",
+         "kills": 1
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": 3,
+     "resultados": [
+      {
+       "equipo": "br-01",
+       "posicion": 5,
+       "jugadores": [
+        {
+         "ign": "RayoFF",
+         "kills": 1
+        },
+        {
+         "ign": "TitanTv",
+         "kills": 2
+        },
+        {
+         "ign": "Flash77",
+         "kills": 2
+        },
+        {
+         "ign": "BlazeTv",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "br-02",
+       "posicion": 10,
+       "jugadores": [
+        {
+         "ign": "KiraZero",
+         "kills": 1
+        },
+        {
+         "ign": "Nova01",
+         "kills": 0
+        },
+        {
+         "ign": "Blaze01",
+         "kills": 1
+        },
+        {
+         "ign": "RexX",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "br-03",
+       "posicion": 6,
+       "jugadores": [
+        {
+         "ign": "FrostOk",
+         "kills": 0
+        },
+        {
+         "ign": "ViperMX",
+         "kills": 4
+        },
+        {
+         "ign": "MegaX",
+         "kills": 3
+        },
+        {
+         "ign": "MegaPro",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "br-04",
+       "posicion": 8,
+       "jugadores": [
+        {
+         "ign": "ViperTv",
+         "kills": 0
+        },
+        {
+         "ign": "KiraMX",
+         "kills": 0
+        },
+        {
+         "ign": "MegaJr",
+         "kills": 3
+        },
+        {
+         "ign": "Flash01",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "br-05",
+       "posicion": 9,
+       "jugadores": [
+        {
+         "ign": "GhostX",
+         "kills": 0
+        },
+        {
+         "ign": "NitroKing",
+         "kills": 0
+        },
+        {
+         "ign": "SniperMX",
+         "kills": 2
+        },
+        {
+         "ign": "TurboHD",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "br-06",
+       "posicion": 1,
+       "jugadores": [
+        {
+         "ign": "Lobo01",
+         "kills": 3
+        },
+        {
+         "ign": "DanteHD",
+         "kills": 1
+        },
+        {
+         "ign": "Mega77",
+         "kills": 1
+        },
+        {
+         "ign": "TitoZero",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "br-07",
+       "posicion": 7,
+       "jugadores": [
+        {
+         "ign": "FrostX",
+         "kills": 3
+        },
+        {
+         "ign": "FlashKing",
+         "kills": 3
+        },
+        {
+         "ign": "DanteTv",
+         "kills": 0
+        },
+        {
+         "ign": "Cobra01",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "br-08",
+       "posicion": 4,
+       "jugadores": [
+        {
+         "ign": "DanteX",
+         "kills": 0
+        },
+        {
+         "ign": "ShadowFF",
+         "kills": 2
+        },
+        {
+         "ign": "ViperHD",
+         "kills": 3
+        },
+        {
+         "ign": "TurboZero",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "br-09",
+       "posicion": 2,
+       "jugadores": [
+        {
+         "ign": "RayoX",
+         "kills": 3
+        },
+        {
+         "ign": "MegaTv",
+         "kills": 0
+        },
+        {
+         "ign": "SniperJr",
+         "kills": 2
+        },
+        {
+         "ign": "NitroZero",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "br-10",
+       "posicion": 3,
+       "jugadores": [
+        {
+         "ign": "TurboFF",
+         "kills": 2
+        },
+        {
+         "ign": "NinjaX",
+         "kills": 1
+        },
+        {
+         "ign": "BlazeKing",
+         "kills": 0
+        },
+        {
+         "ign": "LoboX",
+         "kills": 4
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": 4,
+     "resultados": [
+      {
+       "equipo": "br-01",
+       "posicion": 10,
+       "jugadores": [
+        {
+         "ign": "RayoFF",
+         "kills": 1
+        },
+        {
+         "ign": "TitanTv",
+         "kills": 1
+        },
+        {
+         "ign": "Flash77",
+         "kills": 1
+        },
+        {
+         "ign": "BlazeTv",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "br-02",
+       "posicion": 6,
+       "jugadores": [
+        {
+         "ign": "KiraZero",
+         "kills": 1
+        },
+        {
+         "ign": "Nova01",
+         "kills": 0
+        },
+        {
+         "ign": "Blaze01",
+         "kills": 2
+        },
+        {
+         "ign": "RexX",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "br-03",
+       "posicion": 3,
+       "jugadores": [
+        {
+         "ign": "FrostOk",
+         "kills": 3
+        },
+        {
+         "ign": "ViperMX",
+         "kills": 1
+        },
+        {
+         "ign": "MegaX",
+         "kills": 1
+        },
+        {
+         "ign": "MegaPro",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "br-04",
+       "posicion": 2,
+       "jugadores": [
+        {
+         "ign": "ViperTv",
+         "kills": 3
+        },
+        {
+         "ign": "KiraMX",
+         "kills": 3
+        },
+        {
+         "ign": "MegaJr",
+         "kills": 1
+        },
+        {
+         "ign": "Flash01",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "br-05",
+       "posicion": 1,
+       "jugadores": [
+        {
+         "ign": "GhostX",
+         "kills": 4
+        },
+        {
+         "ign": "NitroKing",
+         "kills": 2
+        },
+        {
+         "ign": "SniperMX",
+         "kills": 3
+        },
+        {
+         "ign": "TurboHD",
+         "kills": 3
+        }
+       ]
+      },
+      {
+       "equipo": "br-06",
+       "posicion": 9,
+       "jugadores": [
+        {
+         "ign": "Lobo01",
+         "kills": 1
+        },
+        {
+         "ign": "DanteHD",
+         "kills": 0
+        },
+        {
+         "ign": "Mega77",
+         "kills": 2
+        },
+        {
+         "ign": "TitoZero",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "br-07",
+       "posicion": 4,
+       "jugadores": [
+        {
+         "ign": "FrostX",
+         "kills": 2
+        },
+        {
+         "ign": "FlashKing",
+         "kills": 3
+        },
+        {
+         "ign": "DanteTv",
+         "kills": 1
+        },
+        {
+         "ign": "Cobra01",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "br-08",
+       "posicion": 5,
+       "jugadores": [
+        {
+         "ign": "DanteX",
+         "kills": 3
+        },
+        {
+         "ign": "ShadowFF",
+         "kills": 1
+        },
+        {
+         "ign": "ViperHD",
+         "kills": 2
+        },
+        {
+         "ign": "TurboZero",
+         "kills": 4
+        }
+       ]
+      },
+      {
+       "equipo": "br-09",
+       "posicion": 7,
+       "jugadores": [
+        {
+         "ign": "RayoX",
+         "kills": 2
+        },
+        {
+         "ign": "MegaTv",
+         "kills": 2
+        },
+        {
+         "ign": "SniperJr",
+         "kills": 3
+        },
+        {
+         "ign": "NitroZero",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "br-10",
+       "posicion": 8,
+       "jugadores": [
+        {
+         "ign": "TurboFF",
+         "kills": 1
+        },
+        {
+         "ign": "NinjaX",
+         "kills": 4
+        },
+        {
+         "ign": "BlazeKing",
+         "kills": 0
+        },
+        {
+         "ign": "LoboX",
+         "kills": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "numero": 5,
+     "resultados": [
+      {
+       "equipo": "br-01",
+       "posicion": 3,
+       "jugadores": [
+        {
+         "ign": "RayoFF",
+         "kills": 1
+        },
+        {
+         "ign": "TitanTv",
+         "kills": 0
+        },
+        {
+         "ign": "Flash77",
+         "kills": 3
+        },
+        {
+         "ign": "BlazeTv",
+         "kills": 4
+        }
+       ]
+      },
+      {
+       "equipo": "br-02",
+       "posicion": 10,
+       "jugadores": [
+        {
+         "ign": "KiraZero",
+         "kills": 1
+        },
+        {
+         "ign": "Nova01",
+         "kills": 2
+        },
+        {
+         "ign": "Blaze01",
+         "kills": 2
+        },
+        {
+         "ign": "RexX",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "br-03",
+       "posicion": 6,
+       "jugadores": [
+        {
+         "ign": "FrostOk",
+         "kills": 2
+        },
+        {
+         "ign": "ViperMX",
+         "kills": 2
+        },
+        {
+         "ign": "MegaX",
+         "kills": 1
+        },
+        {
+         "ign": "MegaPro",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "br-04",
+       "posicion": 8,
+       "jugadores": [
+        {
+         "ign": "ViperTv",
+         "kills": 1
+        },
+        {
+         "ign": "KiraMX",
+         "kills": 0
+        },
+        {
+         "ign": "MegaJr",
+         "kills": 0
+        },
+        {
+         "ign": "Flash01",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "br-05",
+       "posicion": 2,
+       "jugadores": [
+        {
+         "ign": "GhostX",
+         "kills": 0
+        },
+        {
+         "ign": "NitroKing",
+         "kills": 3
+        },
+        {
+         "ign": "SniperMX",
+         "kills": 3
+        },
+        {
+         "ign": "TurboHD",
+         "kills": 2
+        }
+       ]
+      },
+      {
+       "equipo": "br-06",
+       "posicion": 4,
+       "jugadores": [
+        {
+         "ign": "Lobo01",
+         "kills": 3
+        },
+        {
+         "ign": "DanteHD",
+         "kills": 1
+        },
+        {
+         "ign": "Mega77",
+         "kills": 2
+        },
+        {
+         "ign": "TitoZero",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "br-07",
+       "posicion": 7,
+       "jugadores": [
+        {
+         "ign": "FrostX",
+         "kills": 0
+        },
+        {
+         "ign": "FlashKing",
+         "kills": 0
+        },
+        {
+         "ign": "DanteTv",
+         "kills": 3
+        },
+        {
+         "ign": "Cobra01",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "br-08",
+       "posicion": 9,
+       "jugadores": [
+        {
+         "ign": "DanteX",
+         "kills": 1
+        },
+        {
+         "ign": "ShadowFF",
+         "kills": 4
+        },
+        {
+         "ign": "ViperHD",
+         "kills": 0
+        },
+        {
+         "ign": "TurboZero",
+         "kills": 0
+        }
+       ]
+      },
+      {
+       "equipo": "br-09",
+       "posicion": 5,
+       "jugadores": [
+        {
+         "ign": "RayoX",
+         "kills": 2
+        },
+        {
+         "ign": "MegaTv",
+         "kills": 2
+        },
+        {
+         "ign": "SniperJr",
+         "kills": 0
+        },
+        {
+         "ign": "NitroZero",
+         "kills": 1
+        }
+       ]
+      },
+      {
+       "equipo": "br-10",
+       "posicion": 1,
+       "jugadores": [
+        {
+         "ign": "TurboFF",
+         "kills": 1
+        },
+        {
+         "ign": "NinjaX",
+         "kills": 2
+        },
+        {
+         "ign": "BlazeKing",
+         "kills": 2
+        },
+        {
+         "ign": "LoboX",
+         "kills": 0
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

@@ -24,3 +24,12 @@ export const cargarEquipos = () => leerJSON("equipos");
 
 // Sprint 5: calendario de salas por región. Con backend será GET /api/calendario.
 export const cargarCalendario = () => leerJSON("calendario");
+
+// Sprint 6: resultados por sala y datos para armar la clasificación.
+// Con backend, la clasificación vendrá ya calculada y validada por el servidor.
+export const cargarResultados = () => leerJSON("resultados");
+
+export async function cargarDatosClasificacion() {
+  const [equiposData, resultadosData] = await Promise.all([cargarEquipos(), cargarResultados()]);
+  return { equiposData, resultadosData };
+}
