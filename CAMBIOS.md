@@ -70,8 +70,22 @@ Cada cambio indica a qué sprint pertenece. Los datos de ejemplo siguen en `data
 - Privacidad: solo se muestran nick, rol y país. El nombre completo, el UID y la fecha de nacimiento nunca salen en páginas públicas.
 - Usa los mismos datos de ejemplo que Equipos y Tablas (`equipos.json` y `resultados.json`).
 
+## Sprint 8: Paneles (nuevo)
+- Nueva sección Panel, con un icono de acceso en el navbar y un enlace en el pie de página.
+- **Acceso de demostración:** se elige un rol, sin contraseña. La sesión vive solo en la pestaña (sessionStorage). No protege nada: el aviso lo dice en pantalla. La protección real (login, sesiones y permisos por rol) irá en el servidor.
+- **Panel del capitán** (equipo Rayo Sur de ejemplo): cambio de logo con vista previa y validación (PNG, JPG o WEBP, hasta 2 MB); plantilla de 4 titulares y 2 suplentes donde puede corregir nick, rol, país y dispositivo; ve los datos privados de su propio equipo; validación de nicks repetidos y de la regla de nacionalidad.
+- **Panel del staff, Registros:** lista con filtros por estado y contadores; ventana de revisión con 6 comprobaciones automáticas (plantilla, edad mínima, nacionalidad, países de la región, dispositivo, UID); datos privados de los jugadores solo aquí; Aprobar queda bloqueado si hay problemas; Rechazar exige un motivo (se sugiere uno con los problemas). Si la región ya tiene los 30 cupos, un equipo aprobado pasa a lista de espera.
+- **Panel del staff, Resultados:** formulario por región con el lugar de cada equipo y los kills de sus cuatro titulares; validación (lugares sin repetir de 1 a 12, kills enteros de 0 a 30); vista previa de la clasificación con el MVP de la sala; publicar es simulado.
+- **Panel del staff, Reglamento:** edición del título y el texto de cada sección, con vista previa. Los cambios se ven en la página Reglamento mientras no se recargue. El texto es plano (los párrafos se separan con una línea en blanco) y el HTML que se escriba se muestra como texto.
+- Reglas en `js/utils/revision.js` (funciones puras), con 9 pruebas nuevas en `tests/revision.test.js`. `npm test` corre ahora 21 pruebas.
+- Datos de demostración en `data/panel-demo.json`: nombres, UID y fechas inventados, con problemas puestos a propósito en dos registros para ver cómo los detecta la revisión.
+- Los botones desactivados ahora se ven apagados.
+- Nada de lo que hace el panel se guarda: todo vive en memoria hasta recargar. El backend lo guardará.
+
 ## Decisiones pendientes
 - Verificación con CURP: por ahora se pide la fecha de nacimiento. Falta decidir cómo se verifica la identidad en cada país.
 - Desempate por "Booyah final": falta confirmarlo con la organización.
 - Cómo se reparten 30 equipos en salas de 12 y cuántas fases hay. En la demo, los 10 equipos confirmados juegan todos en cada sala.
 - Qué pasa si hay empate en el MVP de una sala (hoy se muestran todos los empatados).
+- Hasta cuándo puede el capitán cambiar su plantilla, y quién aprueba los cambios de jugadores.
+- Cómo se verifica la identidad de los jugadores en cada país (hoy el staff solo ve nombre, UID y fecha de nacimiento).

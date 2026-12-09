@@ -1,0 +1,409 @@
+{
+ "aviso": "Datos de demostración. Los nombres, UID y fechas son inventados.",
+ "capitan": {
+  "correo": "capitan@ejemplo.com",
+  "equipoId": "sur-01",
+  "estado": "aprobado",
+  "privados": {
+   "Frost77": {
+    "nombreCompleto": "Tomás Campos Ibarra",
+    "uid": "235646772",
+    "nacimiento": "2003-12-02"
+   },
+   "AlphaJr": {
+    "nombreCompleto": "Sofía Ortiz Silva",
+    "uid": "971088132",
+    "nacimiento": "2006-04-13"
+   },
+   "ZenHD": {
+    "nombreCompleto": "Camila Benítez Aguirre",
+    "uid": "586547245",
+    "nacimiento": "2005-08-19"
+   },
+   "FrostHD": {
+    "nombreCompleto": "Isabella Ibarra Castro",
+    "uid": "620871604",
+    "nacimiento": "2003-01-23"
+   },
+   "MegaKing": {
+    "nombreCompleto": "Renata Luna Aguirre",
+    "uid": "507029132",
+    "nacimiento": "2007-02-22"
+   },
+   "ZenFF": {
+    "nombreCompleto": "Renata Vega Castro",
+    "uid": "514860788",
+    "nacimiento": "2006-07-04"
+   }
+  }
+ },
+ "registros": [
+  {
+   "id": "reg-01",
+   "equipo": "Fénix Austral",
+   "region": "sur",
+   "pais": "ARG",
+   "correo": "fenix@ejemplo.com",
+   "recibido": "2027-01-11",
+   "estado": "pendiente",
+   "jugadores": [
+    {
+     "ign": "FenixAr",
+     "nombreCompleto": "Mateo Núñez Silva",
+     "uid": "842278337",
+     "rol": "Rusher",
+     "pais": "ARG",
+     "dispositivo": "android",
+     "nacimiento": "2005-11-17",
+     "titular": true
+    },
+    {
+     "ign": "Brasa10",
+     "nombreCompleto": "Isabella Ortiz Castro",
+     "uid": "679515483",
+     "rol": "Soporte",
+     "pais": "ARG",
+     "dispositivo": "android",
+     "nacimiento": "2005-12-07",
+     "titular": true
+    },
+    {
+     "ign": "CieloSur",
+     "nombreCompleto": "Valeria Benítez Benítez",
+     "uid": "406717820",
+     "rol": "Francotirador",
+     "pais": "ARG",
+     "dispositivo": "ios",
+     "nacimiento": "2008-07-05",
+     "titular": true
+    },
+    {
+     "ign": "Nube77",
+     "nombreCompleto": "Diego Vega Núñez",
+     "uid": "853922903",
+     "rol": "Granadero",
+     "pais": "ARG",
+     "dispositivo": "ios",
+     "nacimiento": "2007-08-17",
+     "titular": true
+    },
+    {
+     "ign": "LunaAr",
+     "nombreCompleto": "Felipe Peña Paredes",
+     "uid": "261232934",
+     "rol": "IGL",
+     "pais": "ARG",
+     "dispositivo": "ios",
+     "nacimiento": "2006-05-17",
+     "titular": false
+    },
+    {
+     "ign": "TrenFF",
+     "nombreCompleto": "Sofía Silva Campos",
+     "uid": "361870901",
+     "rol": "Rusher",
+     "pais": "URY",
+     "dispositivo": "android",
+     "nacimiento": "2004-06-08",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "reg-02",
+   "equipo": "Lobos del Norte",
+   "region": "norte",
+   "pais": "MEX",
+   "correo": "lobos@ejemplo.com",
+   "recibido": "2027-01-11",
+   "estado": "pendiente",
+   "jugadores": [
+    {
+     "ign": "LoboMX1",
+     "nombreCompleto": "Renata Molina Luna",
+     "uid": "373560244",
+     "rol": "Rusher",
+     "pais": "MEX",
+     "dispositivo": "ios",
+     "nacimiento": "2004-12-14",
+     "titular": true
+    },
+    {
+     "ign": "AulloTV",
+     "nombreCompleto": "Diego Ibarra Vega",
+     "uid": "278436185",
+     "rol": "Soporte",
+     "pais": "MEX",
+     "dispositivo": "android",
+     "nacimiento": "2003-03-10",
+     "titular": true
+    },
+    {
+     "ign": "Garra99",
+     "nombreCompleto": "Lucas Herrera Ibarra",
+     "uid": "467022049",
+     "rol": "Francotirador",
+     "pais": "MEX",
+     "dispositivo": "android",
+     "nacimiento": "2006-07-08",
+     "titular": true
+    },
+    {
+     "ign": "Colmillo",
+     "nombreCompleto": "Valeria Luna Benítez",
+     "uid": "537179308",
+     "rol": "Granadero",
+     "pais": "MEX",
+     "dispositivo": "ios",
+     "nacimiento": "2002-10-03",
+     "titular": true
+    },
+    {
+     "ign": "SombraMX",
+     "nombreCompleto": "Joaquín Vega Molina",
+     "uid": "191542795",
+     "rol": "IGL",
+     "pais": "MEX",
+     "dispositivo": "android",
+     "nacimiento": "2008-09-17",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "reg-03",
+   "equipo": "Marea Roja",
+   "region": "sur",
+   "pais": "CHL",
+   "correo": "marea@ejemplo.com",
+   "recibido": "2027-01-12",
+   "estado": "pendiente",
+   "jugadores": [
+    {
+     "ign": "MareaCL",
+     "nombreCompleto": "Emilio Ortiz Aguirre",
+     "uid": "860399638",
+     "rol": "Rusher",
+     "pais": "CHL",
+     "dispositivo": "android",
+     "nacimiento": "2006-02-07",
+     "titular": true
+    },
+    {
+     "ign": "Ola13",
+     "nombreCompleto": "Camila Ortiz Núñez",
+     "uid": "514821851",
+     "rol": "Soporte",
+     "pais": "CHL",
+     "dispositivo": "android",
+     "nacimiento": "2007-05-12",
+     "titular": true
+    },
+    {
+     "ign": "CoralCL",
+     "nombreCompleto": "Martina Campos Herrera",
+     "uid": "793472378",
+     "rol": "Francotirador",
+     "pais": "CHL",
+     "dispositivo": "ios",
+     "nacimiento": "2003-01-20",
+     "titular": true
+    },
+    {
+     "ign": "Faro88",
+     "nombreCompleto": "Mateo Rojas Rojas",
+     "uid": "462411938",
+     "rol": "Granadero",
+     "pais": "CHL",
+     "dispositivo": "ios",
+     "nacimiento": "2005-02-03",
+     "titular": true
+    },
+    {
+     "ign": "Brisa5",
+     "nombreCompleto": "Isabella Silva Aguirre",
+     "uid": "971210819",
+     "rol": "IGL",
+     "pais": "CHL",
+     "dispositivo": "ios",
+     "nacimiento": "2011-06-15",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "reg-04",
+   "equipo": "Sombra Azul",
+   "region": "norte",
+   "pais": "COL",
+   "correo": "sombra@ejemplo.com",
+   "recibido": "2027-01-12",
+   "estado": "pendiente",
+   "jugadores": [
+    {
+     "ign": "AzulCO",
+     "nombreCompleto": "Lucas Vega Benítez",
+     "uid": "795693401",
+     "rol": "Rusher",
+     "pais": "COL",
+     "dispositivo": "android",
+     "nacimiento": "2007-08-17",
+     "titular": true
+    },
+    {
+     "ign": "Noche22",
+     "nombreCompleto": "Sofía Aguirre Ibarra",
+     "uid": "795693401",
+     "rol": "Soporte",
+     "pais": "COL",
+     "dispositivo": "ios",
+     "nacimiento": "2005-04-02",
+     "titular": true
+    },
+    {
+     "ign": "Eco77",
+     "nombreCompleto": "Isabella Molina Benítez",
+     "uid": "219609954",
+     "rol": "Francotirador",
+     "pais": "COL",
+     "dispositivo": "android",
+     "nacimiento": "2003-12-01",
+     "titular": true
+    },
+    {
+     "ign": "Bruma",
+     "nombreCompleto": "Felipe Herrera Campos",
+     "uid": "990416462",
+     "rol": "Granadero",
+     "pais": "PAN",
+     "dispositivo": "ios",
+     "nacimiento": "2006-02-24",
+     "titular": true
+    },
+    {
+     "ign": "Rayo09",
+     "nombreCompleto": "Felipe Peña Silva",
+     "uid": "448009256",
+     "rol": "IGL",
+     "pais": "PAN",
+     "dispositivo": "ios",
+     "nacimiento": "2007-09-21",
+     "titular": false
+    },
+    {
+     "ign": "Duna66",
+     "nombreCompleto": "Isabella Herrera Paredes",
+     "uid": "758384996",
+     "rol": "Rusher",
+     "pais": "PAN",
+     "dispositivo": "ios",
+     "nacimiento": "2002-12-11",
+     "titular": false
+    }
+   ]
+  },
+  {
+   "id": "reg-05",
+   "equipo": "Cometa FC",
+   "region": "sur",
+   "pais": "PER",
+   "correo": "cometa@ejemplo.com",
+   "recibido": "2027-01-11",
+   "estado": "aprobado",
+   "jugadores": [
+    {
+     "ign": "CometaPE",
+     "nombreCompleto": "Lucía Silva Paredes",
+     "uid": "185492825",
+     "rol": "Rusher",
+     "pais": "PER",
+     "dispositivo": "ios",
+     "nacimiento": "2007-06-26",
+     "titular": true
+    },
+    {
+     "ign": "Estela1",
+     "nombreCompleto": "Martina Paredes Campos",
+     "uid": "941033410",
+     "rol": "Soporte",
+     "pais": "PER",
+     "dispositivo": "ios",
+     "nacimiento": "2007-02-07",
+     "titular": true
+    },
+    {
+     "ign": "Orbita",
+     "nombreCompleto": "Andrés Campos Ibarra",
+     "uid": "728106137",
+     "rol": "Francotirador",
+     "pais": "PER",
+     "dispositivo": "ios",
+     "nacimiento": "2003-05-13",
+     "titular": true
+    },
+    {
+     "ign": "Polvo44",
+     "nombreCompleto": "Felipe Ibarra Campos",
+     "uid": "981458458",
+     "rol": "Granadero",
+     "pais": "PER",
+     "dispositivo": "ios",
+     "nacimiento": "2007-07-07",
+     "titular": true
+    }
+   ]
+  },
+  {
+   "id": "reg-06",
+   "equipo": "Tigre Dorado",
+   "region": "br",
+   "pais": "BRA",
+   "correo": "tigre@ejemplo.com",
+   "recibido": "2027-01-13",
+   "estado": "rechazado",
+   "jugadores": [
+    {
+     "ign": "TigreBR",
+     "nombreCompleto": "Andrés Castro Cruz",
+     "uid": "275500193",
+     "rol": "Rusher",
+     "pais": "BRA",
+     "dispositivo": "android",
+     "nacimiento": "2005-12-28",
+     "titular": true
+    },
+    {
+     "ign": "Ouro10",
+     "nombreCompleto": "Renata Luna Vega",
+     "uid": "770609891",
+     "rol": "Soporte",
+     "pais": "BRA",
+     "dispositivo": "ios",
+     "nacimiento": "2004-05-26",
+     "titular": true
+    },
+    {
+     "ign": "Garra55",
+     "nombreCompleto": "Daniela Cruz Cruz",
+     "uid": "778791011",
+     "rol": "Francotirador",
+     "pais": "BRA",
+     "dispositivo": "ios",
+     "nacimiento": "2003-06-08",
+     "titular": true
+    },
+    {
+     "ign": "Selva9",
+     "nombreCompleto": "Tomás Benítez Silva",
+     "uid": "351503353",
+     "rol": "Granadero",
+     "pais": "BRA",
+     "dispositivo": "android",
+     "nacimiento": "2004-08-25",
+     "titular": true
+    }
+   ],
+   "motivo": "No se pudo verificar la identidad de uno de los jugadores."
+  }
+ ]
+}

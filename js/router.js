@@ -8,9 +8,10 @@ import * as jugadores from "./pages/jugadores.js";
 import * as inscripciones from "./pages/inscripciones.js";
 import * as reglamento from "./pages/reglamento.js";
 import * as assets from "./pages/assets.js";
+import * as panel from "./pages/panel.js";
 
 // Cada página exporta: titulo, render(torneo) y, si lo necesita, montar(main, torneo).
-const PAGINAS = { inicio, formato, calendario, equipos, tablas, jugadores, inscripciones, reglamento, assets };
+const PAGINAS = { inicio, formato, calendario, equipos, tablas, jugadores, inscripciones, reglamento, assets, panel };
 
 function rutaActual() {
   const nombre = location.hash.replace(/^#\/?/, "");

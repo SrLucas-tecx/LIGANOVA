@@ -11,4 +11,8 @@ export const ENLACES = [
 ];
 
 // El pie de página suma Inscripciones, que en el navbar es el botón principal.
-export const ENLACES_PIE = [...ENLACES, { ruta: "inscripciones", texto: "Inscripciones" }];
+export const ENLACES_PIE = [
+  ...ENLACES,
+  { ruta: "inscripciones", texto: "Inscripciones" },
+  { ruta: "panel", texto: "Panel de acceso" },
+];

@@ -24,6 +24,10 @@ export function renderNavbar(torneo) {
       </nav>
 
       <div class="flex items-center gap-2">
+        <a href="#panel" data-ruta="panel" aria-label="Panel de capitanes y staff"
+           class="inline-flex size-10 items-center justify-center rounded-lg border border-niebla transition-colors hover:bg-niebla aria-[current=page]:bg-tinta aria-[current=page]:text-papel">
+          <i data-lucide="user" class="size-5"></i>
+        </a>
         <a href="#inscripciones" class="btn btn-primario hidden py-2 text-sm sm:inline-flex">Inscribirme</a>
         <button
           type="button"

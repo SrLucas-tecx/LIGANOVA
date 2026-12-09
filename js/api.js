@@ -33,3 +33,7 @@ export async function cargarDatosClasificacion() {
   const [equiposData, resultadosData] = await Promise.all([cargarEquipos(), cargarResultados()]);
   return { equiposData, resultadosData };
 }
+
+// Sprint 8: datos de demostración de los paneles (con datos privados inventados).
+// Con backend, cada panel pedirá solo lo que su rol puede ver.
+export const cargarPanelDemo = () => leerJSON("panel-demo");

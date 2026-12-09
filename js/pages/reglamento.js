@@ -1,4 +1,4 @@
-import { esc } from "../utils/html.js";
+import { esc, parrafos } from "../utils/html.js";
 import { encabezadoPagina } from "../components/encabezado-pagina.js";
 
 export const titulo = "Reglamento";
@@ -42,7 +42,7 @@ function secciones(lista) {
           ${esc(s.titulo)}
           <i data-lucide="chevron-down" class="size-5 shrink-0 transition-transform group-open:rotate-180"></i>
         </summary>
-        <p class="max-w-2xl pb-6 leading-relaxed text-tinta-suave">${esc(s.texto)}</p>
+        <div class="grid max-w-2xl gap-3 pb-6 leading-relaxed text-tinta-suave">${parrafos(s.texto).map((p) => `<p>${esc(p)}</p>`).join("")}</div>
       </details>`
     )
     .join("");
